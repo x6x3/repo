@@ -33,10 +33,6 @@
           "class": "DepictionTableTextView",
           "title": "Developer",
           "text": "x6x3"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Unofficial. Not made by or connected to Telegram. Based on Telegram for iOS, under the GNU GPL. The source code is available on request, for at least three years: t.me/rai5E."
         }
       ]
     },

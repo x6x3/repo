@@ -1,0 +1,38 @@
+Package: com.x6x3.teleunlimt
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: mobilesubstrate
+Filename: debs/com.x6x3.teleunlimt_1.0_iphoneos-arm64.deb
+Size: 12448
+MD5sum: 93dd1496b0de4dfdd7cbdf4a118d5d19
+SHA1: 82b17baa9152f86e180956a1b142df1c5f6d0ce2
+SHA256: 859506645627a2a7e76f7a9b89938a973d1552bfc7c13a261f86e59e56b72cb1
+Section: Tweaks
+Homepage: https://github.com/x6x3/TeleUnlimt
+Description: Add unlimited accounts in Telegram
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/teleunlimt.html
+Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
+Name: Unlimited accs for Telegram
+SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
+
+Package: com.x6x3.teleunlimt
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: x6x3
+Depends: mobilesubstrate
+Filename: debs/com.x6x3.teleunlimt_1.0_iphoneos-arm.deb
+Size: 12412
+MD5sum: 0a0a3fa9fc84ea2b5e79870b3377d29d
+SHA1: fd5af8148d2d747b9cc88b72c28d977228b32668
+SHA256: 17b5bde4e590eff8773a68f318beaf2e3c71173d0df0197aa8e3e46906bd23b1
+Section: Tweaks
+Homepage: https://github.com/x6x3/TeleUnlimt
+Description: Add unlimited accounts in Telegram
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/teleunlimt.html
+Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
+Name: Unlimited accs for Telegram
+SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
+

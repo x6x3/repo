@@ -1,0 +1,54 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#8a8f98",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Add unlimited accounts in Telegram.\n\nWhen Telegram shows its limit screen as you add an account, the tweak closes that screen and starts adding the account.\n\nRestart Telegram after installing."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootful and rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "x6x3"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source on GitHub",
+          "action": "https://github.com/x6x3/TeleUnlimt"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Not made by or connected to Telegram."
+        }
+      ]
+    },
+    {
+      "tabname": "Changes",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0**\n\nFirst release."
+        }
+      ]
+    }
+  ]
+}

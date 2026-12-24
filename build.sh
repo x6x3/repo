@@ -22,11 +22,13 @@ sums() {
   echo 'Suite: stable'
   echo 'Version: 1.0'
   echo 'Codename: ios'
-  echo 'Architectures: iphoneos-arm iphoneos-arm64'
+  echo 'Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e'
   echo 'Components: main'
-  echo 'Description: Tweaks by x6x3'
+  echo 'Description: Tweaks and apps by x6x3'
   echo "Date: $(LC_ALL=C date -u '+%a, %d %b %Y %H:%M:%S UTC')"
   sums MD5Sum 'md5 -r'
   sums SHA1 'shasum -a 1'
   sums SHA256 'shasum -a 256'
 } > Release
+
+node pages.mjs

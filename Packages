@@ -1,3 +1,63 @@
+Package: com.x6x3.raigramlite
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Filename: debs/RaigramLite_1.0_iphoneos-arm64.deb
+Size: 120728
+MD5sum: 1b89de4cbfe2dc3d4d32f87b25519872
+SHA1: f923f6a34557b1bba3434038a24f780afa743898
+SHA256: d91f31ccbe170d116632c9dd3ae211e3591d421f36af0269a682374757bde4e9
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Name: Raigram Lite
+SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+
+Package: com.x6x3.raigramlite
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Filename: debs/RaigramLite_1.0_iphoneos-arm.deb
+Size: 120688
+MD5sum: 0e2843e9ae01b4e09924be5ab89442af
+SHA1: 4f2843c58e982683b2f4ae4125776fd91dcca0f9
+SHA256: 8c255d4dc5ccf3f765886639f5690c6d823de4e90eae0003e9d04f2254e9603b
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Name: Raigram Lite
+SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+
+Package: com.x6x3.raigramlite
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Filename: debs/RaigramLite_1.0_iphoneos-arm64e.deb
+Size: 120690
+MD5sum: d3ac4cb3ebae88dea9f8615f6f2a376c
+SHA1: bc48870e317eb08d36021f5705ee37a1496fbdb3
+SHA256: f804e9a30b71052528fcdccf095515f76b4746a2ba467e2934e0cdf483ce2b79
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Name: Raigram Lite
+SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+
 Package: com.x6x3.teleunlimt
 Version: 1.0
 Architecture: iphoneos-arm64

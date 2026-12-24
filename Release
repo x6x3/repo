@@ -3,25 +3,25 @@ Label: x6x3
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm iphoneos-arm64
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: Tweaks by x6x3
-Date: Thu, 24 Dec 2026 12:59:24 UTC
+Description: Tweaks and apps by x6x3
+Date: Thu, 24 Dec 2026 13:49:19 UTC
 MD5Sum:
- e49c4f3fe19494052553d34fb371dbe3 1338 Packages
- 1e204f9d281840e295710324cabae119 516 Packages.gz
- f1b4c5ce2f7042bad5e1c8576ca08b27 610 Packages.bz2
- 32ac7c6bd60055cc81acc43d7038b471 596 Packages.xz
- a18b6f95b5a19c8a8833c9fe1c266d4b 509 Packages.zst
+ ab119c4287f5fe639603b3f6e80bfe78 3604 Packages
+ 208339ba9fd739c8611b37ed30d56ddf 960 Packages.gz
+ ceaf706616357eac5621b9ee2a0e8321 1141 Packages.bz2
+ 377e5c4ba93c1acaffa67601b1313c42 1000 Packages.xz
+ 6743117b21681c9b0570ba6f26b88727 947 Packages.zst
 SHA1:
- baf620e61a730a1607106b497358310d50af7306 1338 Packages
- b2ca9f1395aa87dd32e44bbea833049829a9363c 516 Packages.gz
- 4d810e510e579dd8b2a8c1204af2a21ef0ec2eb1 610 Packages.bz2
- 68507ea6d8ff7af2268a43834f46cab09f7e5222 596 Packages.xz
- 942ca9543f36d16f22eb14197a9ed5fbc014e3fc 509 Packages.zst
+ cc67e18373a9f89739767df28712ec66e8f93bb5 3604 Packages
+ e50e5a138740fbe20c47d51c1af862b581433010 960 Packages.gz
+ 91bc59cafa86b8036865527c0dbe39697d8801d6 1141 Packages.bz2
+ b52c663db303cb34f719475d0e69c4274ddcda43 1000 Packages.xz
+ e9631c69fa3c5f87ed2e43f3dcb076c3c68cfc85 947 Packages.zst
 SHA256:
- ac997aa67d53964f281b87de35eaad1753e705eeb765468730f72afb268c4924 1338 Packages
- 2342862a6ff465aac5c58f07d55de4178640e4373ead27592585a730f2704b2c 516 Packages.gz
- 2c723e7a50dde76a2df9c40b3fcdcea196d4744b64b4d98df15516c80b447a2d 610 Packages.bz2
- d7b2e9e15e466d3cb01b4cfd9fa677d3eada47989b172abf24de980511727181 596 Packages.xz
- 747eb177dcfc0d9da84946a6d26e30a503b2c166913597658524e4f246c7cd5e 509 Packages.zst
+ 7d9eaf1d30120080f949f5bf183d95bfd11e9bdf0b8fd626e21a402c1ea6b22d 3604 Packages
+ c6a95ad9fb054c5d7d4a1bf8f5cb55b13dca10630c2c24c60a5fa2415203723c 960 Packages.gz
+ 4e26130041ddf5a0cb0ec5b2b150c8d4ece85d4b96300cbdd0fbc85a69c9fb54 1141 Packages.bz2
+ bb8fc8b8efa45c37cd5ea8514ae3ebb9b3c73e5b6c03f071bfff0b9805e42314 1000 Packages.xz
+ 5a768c4ad0e3b354109ea1c9f0ce13131e1811354f4e99411e1b227774d75dfc 947 Packages.zst

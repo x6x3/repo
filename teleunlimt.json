@@ -21,8 +21,13 @@
         },
         {
           "class": "DepictionTableTextView",
+          "title": "Needs",
+          "text": "iOS 9 or later"
+        },
+        {
+          "class": "DepictionTableTextView",
           "title": "Jailbreak",
-          "text": "Rootful and rootless"
+          "text": "Rootless, Rootful"
         },
         {
           "class": "DepictionTableTextView",
@@ -36,7 +41,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Not made by or connected to Telegram."
+          "markdown": "Raigram Lite already includes this. Not made by or connected to Telegram."
         }
       ]
     },

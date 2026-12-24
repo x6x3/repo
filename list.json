@@ -1,0 +1,39 @@
+[
+  {
+    "id": "com.x6x3.raigramlite",
+    "slug": "raigramlite",
+    "kind": "tweak",
+    "line": "Ghost mode, deleted messages, call recording and unlimited accounts for Telegram.",
+    "text": [
+      "Open it with the button in Telegram's settings, or hold two fingers anywhere in Telegram.",
+      "Messages and recordings stay on your iPhone. The tweak makes no connections of its own."
+    ],
+    "parts": [
+      ["Ghost Mode", "Hides online, typing, read receipts, listened and viewed marks, and story views. Each has its own switch.", "Off at first"],
+      ["Keep Deleted Messages", "Messages stay in the chat after they are deleted, and are listed in one place.", "On at first"],
+      ["Keep Disappearing Messages", "Messages with a timer stay.", "On at first"],
+      ["Record Calls", "Saves both sides of a call as an audio file. In some countries you need the other person's permission.", "Off at first"],
+      ["Screenshots", "Keeps the tweak's own button and menu out of screenshots, or all of Telegram.", "Only the tweak at first"],
+      ["Unlimited Accounts", "Adds an account past Telegram's limit.", "On at first"]
+    ],
+    "needs": "iOS 14 or later",
+    "note": "It replaces Unlimited accs for Telegram, which does only the accounts part. Not made by or connected to Telegram.",
+    "log": [["1.0", "First release."]],
+    "source": "https://github.com/x6x3/RaigramLite"
+  },
+  {
+    "id": "com.x6x3.teleunlimt",
+    "slug": "teleunlimt",
+    "kind": "tweak",
+    "line": "Add unlimited accounts in Telegram.",
+    "text": [
+      "When Telegram shows its limit screen as you add an account, the tweak closes that screen and starts adding the account.",
+      "Restart Telegram after installing."
+    ],
+    "parts": [],
+    "needs": "iOS 9 or later",
+    "note": "Raigram Lite already includes this. Not made by or connected to Telegram.",
+    "log": [["1.0", "First release."]],
+    "source": "https://github.com/x6x3/TeleUnlimt"
+  }
+]

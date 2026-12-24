@@ -81,7 +81,7 @@ page('apps/index.html', 'Apps · x6x3 repo', 'Apps by x6x3 for jailbroken iPhone
 
 for (const item of list) {
   const part = item.parts.length ? `<section class="sect"><h2>Features</h2><ul class="part">${item.parts.map(([name, rows]) => `<li><strong>${esc(name)}</strong>:<ul>${rows.map((row) => `<li>${esc(row)}</li>`).join('')}</ul></li>`).join('')}</ul></section>` : '';
-  const debs = item.debs.map((one) => `<li><a href="/repo/${one.Filename}">${jail[one.Architecture]}</a><span>${Math.round(one.Size / 1000)} KB</span></li>`).join('');
+  const debs = item.debs.map((one) => `<li><a href="/repo/${one.Filename}">${jail[one.Architecture]}</a><span>${one.Size < 1e6 ? `${Math.round(one.Size / 1000)} KB` : `${Math.round(one.Size / 1e6)} MB`}</span></li>`).join('');
   page(`${item.slug}.html`, `${item.name} · x6x3 repo`, item.line, item.kind, `<header class="head">${icon(item, 128).replace('<img', `<img style="view-transition-name:${item.slug}"`)}<div>${title(item.name)}<p>${esc(item.line)}</p></div></header>
 <div class="text">${item.text.map((row) => `<p>${esc(row)}</p>`).join('')}</div>
 ${add}

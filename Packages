@@ -1,3 +1,63 @@
+Package: com.x6x3.raigram
+Version: 13.5-1
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Installed-Size: 233236
+Depends: firmware (>= 15.0)
+Filename: debs/Raigram_13.5_iphoneos-arm64e.deb
+Size: 69437192
+MD5sum: 7bdaa4845c5fe67dc8fb13c5a34ee771
+SHA1: 5fe087db3fbf53ef57f7198c5fd38ae3c1f5557c
+SHA256: c9a2cff99b635fa97fde336574d972c2f4c5f9fef72887ab9f33fdea713117e2
+Section: Applications
+Homepage: https://x6x3.github.io
+Description: A Very Strong Modified Telegram App With All Your needs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigram.html
+Icon: https://x6x3.github.io/repo/icons/raigram.png
+Name: Raigram
+SileoDepiction: https://x6x3.github.io/repo/raigram.json
+
+Package: com.x6x3.raigram
+Version: 13.5-1
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Installed-Size: 233236
+Depends: firmware (>= 15.0)
+Filename: debs/Raigram_13.5_iphoneos-arm64.deb
+Size: 69464852
+MD5sum: ac667fdb7d1c70fa9915c4baa19725c8
+SHA1: 57d4de5056df26ce7580204c2a847bfce99f082b
+SHA256: 2b1aef29a8845c0ac8543cec6280099df7d7016b9fddaedec768f4cdc161e631
+Section: Applications
+Homepage: https://x6x3.github.io
+Description: A Very Strong Modified Telegram App With All Your needs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigram.html
+Icon: https://x6x3.github.io/repo/icons/raigram.png
+Name: Raigram
+SileoDepiction: https://x6x3.github.io/repo/raigram.json
+
+Package: com.x6x3.raigram
+Version: 13.5-1
+Architecture: iphoneos-arm
+Maintainer: Ali Al-Sharif
+Installed-Size: 233236
+Depends: firmware (>= 15.0)
+Filename: debs/Raigram_13.5_iphoneos-arm.deb
+Size: 69440140
+MD5sum: 6f49fcfce1ec1929c7c22cf71c60b5a0
+SHA1: 95a1075307c8802e0cb032268ad1ca668bd50f0e
+SHA256: 00b36f527146a4dbe102d43cc89eb60278d2e1b2df9addf67610897dd984e3e7
+Section: Applications
+Homepage: https://x6x3.github.io
+Description: A Very Strong Modified Telegram App With All Your needs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigram.html
+Icon: https://x6x3.github.io/repo/icons/raigram.png
+Name: Raigram
+SileoDepiction: https://x6x3.github.io/repo/raigram.json
+
 Package: com.x6x3.raigramlite
 Version: 1.0
 Architecture: iphoneos-arm64

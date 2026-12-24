@@ -1,0 +1,54 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#8a8f98",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A Very Strong Modified Telegram App With All Your needs\n\nThis is Closed-Source For Now, soon it will be Open-source."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "13.5-1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Needs",
+          "text": "iOS 15 or later"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless, Rootful, RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "x6x3"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Unofficial. Not made by or connected to Telegram. Based on Telegram for iOS, under the GNU GPL. The source code is available on request, for at least three years: t.me/rai5E."
+        }
+      ]
+    },
+    {
+      "tabname": "Changes",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**13.5-1**\n\nFirst release."
+        }
+      ]
+    }
+  ]
+}

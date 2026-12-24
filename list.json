@@ -1,5 +1,23 @@
 [
   {
+    "id": "com.x6x3.raigram",
+    "slug": "raigram",
+    "kind": "app",
+    "line": "A Very Strong Modified Telegram App With All Your needs",
+    "text": [
+      "This is Closed-Source For Now, soon it will be Open-source."
+    ],
+    "parts": [],
+    "needs": "iOS 15 or later",
+    "note": "Unofficial. Not made by or connected to Telegram. Based on Telegram for iOS, under the GNU GPL. The source code is available on request, for at least three years: t.me/rai5E.",
+    "log": [
+      [
+        "13.5-1",
+        "First release."
+      ]
+    ]
+  },
+  {
     "id": "com.x6x3.raigramlite",
     "slug": "raigramlite",
     "kind": "tweak",
@@ -9,14 +27,46 @@
       "Everything stays on your iPhone."
     ],
     "parts": [
-      ["Ghost Mode", ["Hide online, typing and read receipts.", "Hide story views, and listened or viewed marks."]],
-      ["Messages", ["Keep deleted messages, with a searchable list.", "Keep disappearing messages."]],
-      ["Calls", ["Record calls, then play or share them."]],
-      ["Screenshots", ["Hide the tweak, or all of Telegram."]],
-      ["Accounts", ["Add unlimited accounts."]]
+      [
+        "Ghost Mode",
+        [
+          "Hide online, typing and read receipts.",
+          "Hide story views, and listened or viewed marks."
+        ]
+      ],
+      [
+        "Messages",
+        [
+          "Keep deleted messages, with a searchable list.",
+          "Keep disappearing messages."
+        ]
+      ],
+      [
+        "Calls",
+        [
+          "Record calls, then play or share them."
+        ]
+      ],
+      [
+        "Screenshots",
+        [
+          "Hide the tweak, or all of Telegram."
+        ]
+      ],
+      [
+        "Accounts",
+        [
+          "Add unlimited accounts."
+        ]
+      ]
     ],
     "needs": "iOS 14 or later",
-    "log": [["1.0", "First release."]],
+    "log": [
+      [
+        "1.0",
+        "First release."
+      ]
+    ],
     "source": "https://github.com/x6x3/RaigramLite"
   },
   {
@@ -31,7 +81,12 @@
     "parts": [],
     "needs": "iOS 9 or later",
     "note": "Raigram Lite already includes this. Not made by or connected to Telegram.",
-    "log": [["1.0", "First release."]],
+    "log": [
+      [
+        "1.0",
+        "First release."
+      ]
+    ],
     "source": "https://github.com/x6x3/TeleUnlimt"
   }
 ]

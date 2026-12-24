@@ -28,6 +28,8 @@ code { font: .92em var(--mono); color: var(--head); overflow-wrap: anywhere }
 .add button span { font-size: 16px }
 .add a { flex: 1; justify-content: center; background: var(--head); color: var(--page); font-weight: 560; text-decoration: none; white-space: nowrap }
 .add a + a { background: #232426; color: var(--head) }
+.more { margin-top: 48px }
+.more a { flex: none; background: #232426; color: var(--head) }
 .add a:active, .add button:active { transform: scale(.97) }
 
 .box { position: relative; container-type: inline-size; padding-top: 128px }

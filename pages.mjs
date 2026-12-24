@@ -87,7 +87,7 @@ for (const item of list) {
 ${add}
 ${part}
 <section class="sect"><h2>Packages</h2><ul class="get">${debs}</ul><p class="note" style="margin-top:20px">Version ${item.vers}, for ${esc(item.needs)}.${item.source ? ` <a href="${item.source}">Source on GitHub</a>` : ''}</p></section>
-<section class="sect"><h2>Changes</h2><ul class="get">${item.log.map(([vers, body]) => `<li>${esc(body)}<span>${vers}</span></li>`).join('')}</ul></section>${item.note ? `\n<p class="note">${esc(item.note)}</p>` : ''}`);
+<section class="sect"><h2>Changes</h2><ul class="get">${item.log.map(([vers, body]) => `<li>${esc(body)}<span>${vers}</span></li>`).join('')}</ul></section>${item.about ? `\n<div class="add more"><a href="${item.about}">About ${esc(item.name)}</a></div>` : ''}${item.note ? `\n<p class="note">${esc(item.note)}</p>` : ''}`);
 
   const mark = (body) => ({ class: 'DepictionMarkdownView', markdown: body });
   const cell = (name, body) => ({ class: 'DepictionTableTextView', title: name, text: body });
@@ -98,6 +98,7 @@ ${part}
       ...(item.parts.length ? [line, mark(item.parts.map(([name, rows]) => `**${name}**\n\n${rows.map((row) => `- ${row}`).join('\n')}`).join('\n\n'))] : []),
       line, cell('Version', item.vers), cell('Needs', item.needs), cell('Jailbreak', item.debs.map((one) => jail[one.Architecture]).join(', ')), cell('Developer', 'x6x3'),
       ...(item.source ? [{ class: 'DepictionTableButtonView', title: 'Source on GitHub', action: item.source }] : []),
+      ...(item.about ? [{ class: 'DepictionTableButtonView', title: `About ${item.name}`, action: item.about }] : []),
       ...(item.note ? [mark(item.note)] : [])] },
     { tabname: 'Changes', class: 'DepictionStackView', views: [mark(item.log.map(([vers, body]) => `**${vers}**\n\n${body}`).join('\n\n'))] },
   ] }, null, 2) + '\n');

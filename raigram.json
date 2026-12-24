@@ -33,6 +33,11 @@
           "class": "DepictionTableTextView",
           "title": "Developer",
           "text": "x6x3"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "About Raigram",
+          "action": "https://github.com/x6x3/repo/blob/main/RAIGRAM.md"
         }
       ]
     },

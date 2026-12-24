@@ -86,10 +86,12 @@ code { font: .92em var(--mono); color: var(--head); overflow-wrap: anywhere }
 .text { max-width: 36em }
 .text p + p { margin-top: 12px }
 .sect { margin-top: 72px }
-.part { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none }
-.part li { display: flex; flex-direction: column; padding: 24px; border-radius: 24px; background: var(--tile) }
-.part p { margin: 8px 0 16px; line-height: 1.5 }
-.part small { margin-top: auto; color: var(--dim); font-size: 15px }
+.part, .part ul { margin: 0; padding-left: 1.3em }
+.part { margin-top: 20px }
+.part > li + li { margin-top: 14px }
+.part strong { color: var(--head); font-weight: 600 }
+.part ul { list-style: circle }
+.part ul li { margin-top: 4px }
 .get { margin: 20px 0 0; padding: 0; list-style: none }
 .get li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #232426 }
 .get span { color: var(--dim); font-variant-numeric: tabular-nums; white-space: nowrap }
@@ -97,11 +99,10 @@ code { font: .92em var(--mono); color: var(--head); overflow-wrap: anywhere }
 .foot { margin-top: 88px }
 
 @supports (animation-timeline: view()) {
-  .part li, .sect > h2, .get li { animation: come linear backwards; animation-timeline: view(); animation-range: entry 0% entry 90% }
+  .part > li, .sect > h2, .get li { animation: come linear backwards; animation-timeline: view(); animation-range: entry 0% entry 90% }
 }
 @media (max-width: 800px) {
   .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 24px }
-  .part { grid-template-columns: 1fr }
 }
 @media (max-width: 560px) {
   .add { max-width: none }

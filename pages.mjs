@@ -80,15 +80,14 @@ page('tweaks/index.html', 'Tweaks · x6x3 repo', 'Tweaks by x6x3 for jailbroken 
 page('apps/index.html', 'Apps · x6x3 repo', 'Apps by x6x3 for jailbroken iPhones.', 'app', `<div class="open">${title('Apps')}<p>${apps.length ? 'They get their own icon on your Home Screen.' : 'There are no apps here yet.'}</p>${add}</div>\n${apps.length ? rows(apps) : ''}`);
 
 for (const item of list) {
-  const part = item.parts.length ? `<section class="sect"><h2>What it does</h2><ul class="part">${item.parts.map(([name, body, note]) => `<li><h3>${esc(name)}</h3><p>${esc(body)}</p><small>${esc(note)}</small></li>`).join('')}</ul></section>` : '';
+  const part = item.parts.length ? `<section class="sect"><h2>Features</h2><ul class="part">${item.parts.map(([name, rows]) => `<li><strong>${esc(name)}</strong>:<ul>${rows.map((row) => `<li>${esc(row)}</li>`).join('')}</ul></li>`).join('')}</ul></section>` : '';
   const debs = item.debs.map((one) => `<li><a href="/repo/${one.Filename}">${jail[one.Architecture]}</a><span>${Math.round(one.Size / 1000)} KB</span></li>`).join('');
   page(`${item.slug}.html`, `${item.name} · x6x3 repo`, item.line, item.kind, `<header class="head">${icon(item, 128).replace('<img', `<img style="view-transition-name:${item.slug}"`)}<div>${title(item.name)}<p>${esc(item.line)}</p></div></header>
 <div class="text">${item.text.map((row) => `<p>${esc(row)}</p>`).join('')}</div>
 ${add}
 ${part}
 <section class="sect"><h2>Packages</h2><ul class="get">${debs}</ul><p class="note" style="margin-top:20px">Version ${item.vers}, for ${esc(item.needs)}.${item.source ? ` <a href="${item.source}">Source on GitHub</a>` : ''}</p></section>
-<section class="sect"><h2>Changes</h2><ul class="get">${item.log.map(([vers, body]) => `<li>${esc(body)}<span>${vers}</span></li>`).join('')}</ul></section>
-<p class="note">${esc(item.note)}</p>`);
+<section class="sect"><h2>Changes</h2><ul class="get">${item.log.map(([vers, body]) => `<li>${esc(body)}<span>${vers}</span></li>`).join('')}</ul></section>${item.note ? `\n<p class="note">${esc(item.note)}</p>` : ''}`);
 
   const mark = (body) => ({ class: 'DepictionMarkdownView', markdown: body });
   const cell = (name, body) => ({ class: 'DepictionTableTextView', title: name, text: body });
@@ -96,10 +95,10 @@ ${part}
   writeFileSync(`${item.slug}.json`, JSON.stringify({ minVersion: '0.1', class: 'DepictionTabView', tintColor: '#8a8f98', tabs: [
     { tabname: 'Details', class: 'DepictionStackView', views: [
       mark([item.line, ...item.text].join('\n\n')),
-      ...(item.parts.length ? [line, mark(item.parts.map(([name, body, note]) => `**${name}**\n\n${body} ${note}.`).join('\n\n'))] : []),
+      ...(item.parts.length ? [line, mark(item.parts.map(([name, rows]) => `**${name}**\n\n${rows.map((row) => `- ${row}`).join('\n')}`).join('\n\n'))] : []),
       line, cell('Version', item.vers), cell('Needs', item.needs), cell('Jailbreak', item.debs.map((one) => jail[one.Architecture]).join(', ')), cell('Developer', 'x6x3'),
       ...(item.source ? [{ class: 'DepictionTableButtonView', title: 'Source on GitHub', action: item.source }] : []),
-      mark(item.note)] },
+      ...(item.note ? [mark(item.note)] : [])] },
     { tabname: 'Changes', class: 'DepictionStackView', views: [mark(item.log.map(([vers, body]) => `**${vers}**\n\n${body}`).join('\n\n'))] },
   ] }, null, 2) + '\n');
 }

@@ -9,14 +9,14 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Ghost mode, deleted messages, call recording and unlimited accounts for Telegram.\n\nOpen it with the button in Telegram's settings, or hold two fingers anywhere in Telegram.\n\nMessages and recordings stay on your iPhone. The tweak makes no connections of its own."
+          "markdown": "Ghost mode, deleted messages, call recording and unlimited accounts for Telegram.\n\nOpen it from Telegram's settings, or hold two fingers anywhere in Telegram.\n\nEverything stays on your iPhone."
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Ghost Mode**\n\nHides online, typing, read receipts, listened and viewed marks, and story views. Each has its own switch. Off at first.\n\n**Keep Deleted Messages**\n\nMessages stay in the chat after they are deleted, and are listed in one place. On at first.\n\n**Keep Disappearing Messages**\n\nMessages with a timer stay. On at first.\n\n**Record Calls**\n\nSaves both sides of a call as an audio file. In some countries you need the other person's permission. Off at first.\n\n**Screenshots**\n\nKeeps the tweak's own button and menu out of screenshots, or all of Telegram. Only the tweak at first.\n\n**Unlimited Accounts**\n\nAdds an account past Telegram's limit. On at first."
+          "markdown": "**Ghost Mode**\n\n- Hide online, typing and read receipts.\n- Hide story views, and listened or viewed marks.\n\n**Messages**\n\n- Keep deleted messages, with a searchable list.\n- Keep disappearing messages.\n\n**Calls**\n\n- Record calls, then play or share them.\n\n**Screenshots**\n\n- Hide the tweak, or all of Telegram.\n\n**Accounts**\n\n- Add unlimited accounts."
         },
         {
           "class": "DepictionSeparatorView"
@@ -45,10 +45,6 @@
           "class": "DepictionTableButtonView",
           "title": "Source on GitHub",
           "action": "https://github.com/x6x3/RaigramLite"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "It replaces Unlimited accs for Telegram, which does only the accounts part. Not made by or connected to Telegram."
         }
       ]
     },

@@ -25,7 +25,7 @@ const title = (text) => {
 
 const mark = '<svg viewBox="0 0 256 256" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="31" stroke-linecap="round"><ellipse cx="110" cy="57" rx="29" ry="37"/><path d="M126.8 168.2L55 137M126.8 168.2L207 82M126.8 168.2L62 238M126.8 168.2L189 238"/></svg>';
 const man = '<svg class="man" viewBox="0 0 256 256" aria-hidden="true"><g class="rest"><ellipse class="zero" cx="110" cy="57" rx="29" ry="37"/><path d="M126.8 168.2L55 137M126.8 168.2L62 238M126.8 168.2L189 238"/><path class="hand" d="M126.8 168.2L207 82"/></g></svg>';
-const add = `<div class="add"><a href="sileo://source/${site}">Add to Sileo</a><a href="zbra://sources/add/${site}">Add to Zebra</a></div>`;
+const add = `<div class="add"><button type="button" data-copy="${site}" aria-label="Copy ${site}"><code>${site.slice(8, -1)}</code><span aria-live="polite">Copy</span></button><a href="sileo://source/${site}">Add to Sileo</a><a href="zbra://sources/add/${site}">Add to Zebra</a></div>`;
 
 const page = (path, name, desc, here, main) => writeFileSync(path, `<!doctype html>
 <html lang="en">
@@ -67,7 +67,6 @@ const wall = [...byte].map((code, pos) => (text[pos] ? `<span style="--n:${pos}"
 page('index.html', 'x6x3 repo', 'Tweaks and apps by x6x3 for jailbroken iPhones, for Sileo and Zebra.', 'home', `<section class="hero"><div>
 ${title('x6x3 repo')}
 <p>What I make for jailbroken iPhones.</p>
-<p class="addr"><code>${site}</code><button type="button" data-copy="${site}" aria-live="polite" hidden>Copy</button></p>
 ${add}
 </div>
 <div class="box">${man}<div class="hex" aria-hidden="true">${wall}</div><p>The first ${byte.length} bytes of ${esc(lead.name)}.</p></div></section>
@@ -77,8 +76,8 @@ ${add}
 </div>`);
 
 const rows = (part) => `<ul class="list">${part.map((item, pos) => `<li style="--n:${pos}"><a href="/repo/${item.slug}.html">${icon(item, 80).replace('<img', `<img style="view-transition-name:${item.slug}"`)}<div><h3>${esc(item.name)}</h3><p>${esc(item.line)}</p></div><small>${item.vers}</small></a></li>`).join('')}</ul>`;
-page('tweaks/index.html', 'Tweaks · x6x3 repo', 'Tweaks by x6x3 for jailbroken iPhones.', 'tweak', `<div class="open">${title('Tweaks')}<p>They change apps that are already on your iPhone.</p></div>\n${rows(tool)}`);
-page('apps/index.html', 'Apps · x6x3 repo', 'Apps by x6x3 for jailbroken iPhones.', 'app', `<div class="open">${title('Apps')}<p>${apps.length ? 'They get their own icon on your Home Screen.' : 'There are no apps here yet.'}</p></div>\n${apps.length ? rows(apps) : ''}`);
+page('tweaks/index.html', 'Tweaks · x6x3 repo', 'Tweaks by x6x3 for jailbroken iPhones.', 'tweak', `<div class="open">${title('Tweaks')}<p>They change apps that are already on your iPhone.</p>${add}</div>\n${rows(tool)}`);
+page('apps/index.html', 'Apps · x6x3 repo', 'Apps by x6x3 for jailbroken iPhones.', 'app', `<div class="open">${title('Apps')}<p>${apps.length ? 'They get their own icon on your Home Screen.' : 'There are no apps here yet.'}</p>${add}</div>\n${apps.length ? rows(apps) : ''}`);
 
 for (const item of list) {
   const part = item.parts.length ? `<section class="sect"><h2>What it does</h2><ul class="part">${item.parts.map(([name, body, note]) => `<li><h3>${esc(name)}</h3><p>${esc(body)}</p><small>${esc(note)}</small></li>`).join('')}</ul></section>` : '';

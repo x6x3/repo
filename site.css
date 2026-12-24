@@ -20,13 +20,15 @@ code { font: .92em var(--mono); color: var(--head); overflow-wrap: anywhere }
 
 .hero { display: grid; grid-template-columns: 1fr minmax(0, 440px); gap: 48px; align-items: end; padding: clamp(40px, 9vh, 96px) 0 }
 .hero p { margin-top: 16px }
-.addr { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 16px }
-button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--dim); font: inherit; font-size: 16px; text-decoration: underline 1px; text-underline-offset: .3em; cursor: pointer }
-button:hover { color: var(--head) }
-.add { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px }
-.add a { display: flex; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 25px; background: var(--head); color: var(--page); font-weight: 560; text-decoration: none; transition: transform .3s var(--ease), background-color .2s }
+.add { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; max-width: 420px }
+.add a, .add button { display: flex; align-items: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: 26px; font: inherit; transition: transform .3s var(--ease), background-color .2s }
+.add button { flex: 1 0 100%; justify-content: space-between; gap: 16px; background: var(--tile); color: var(--dim); cursor: pointer }
+.add button:hover { background: var(--lift) }
+.add button code { white-space: nowrap }
+.add button span { font-size: 16px }
+.add a { flex: 1; justify-content: center; background: var(--head); color: var(--page); font-weight: 560; text-decoration: none; white-space: nowrap }
 .add a + a { background: #232426; color: var(--head) }
-.add a:active { transform: scale(.97) }
+.add a:active, .add button:active { transform: scale(.97) }
 
 .box { position: relative; container-type: inline-size; padding-top: 128px }
 .man { position: absolute; right: 9%; top: 0; width: 132px; height: 132px; overflow: visible; fill: none; stroke: var(--head); stroke-width: 28; stroke-linecap: round; stroke-linejoin: round }
@@ -102,6 +104,7 @@ button:hover { color: var(--head) }
   .part { grid-template-columns: 1fr }
 }
 @media (max-width: 560px) {
+  .add { max-width: none }
   body { font-size: 17px }
   .pick { gap: 12px }
   .pick a { min-height: 196px; padding: 20px; border-radius: 26px }

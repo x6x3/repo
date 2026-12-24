@@ -11,6 +11,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "13.5-2",
+        "Shorter description."
+      ],
+      [
         "13.5-1",
         "First release."
       ]

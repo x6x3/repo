@@ -8,8 +8,9 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionMarkdownView",
-          "markdown": "A Very Strong Modified Telegram App With All Your needs\n\nThis is Closed-Source For Now, soon it will be Open-source."
+          "class": "DepictionTableButtonView",
+          "title": "About Raigram",
+          "action": "https://github.com/x6x3/repo/blob/main/RAIGRAM.md"
         },
         {
           "class": "DepictionSeparatorView"
@@ -17,7 +18,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "13.5-1"
+          "text": "13.5-2"
         },
         {
           "class": "DepictionTableTextView",
@@ -33,11 +34,6 @@
           "class": "DepictionTableTextView",
           "title": "Developer",
           "text": "x6x3"
-        },
-        {
-          "class": "DepictionTableButtonView",
-          "title": "About Raigram",
-          "action": "https://github.com/x6x3/repo/blob/main/RAIGRAM.md"
         }
       ]
     },
@@ -47,7 +43,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**13.5-1**\n\nFirst release."
+          "markdown": "**13.5-2**\n\nShorter description.\n\n**13.5-1**\n\nFirst release."
         }
       ]
     }

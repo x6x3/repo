@@ -94,11 +94,10 @@ ${part}
   const line = { class: 'DepictionSeparatorView' };
   writeFileSync(`${item.slug}.json`, JSON.stringify({ minVersion: '0.1', class: 'DepictionTabView', tintColor: '#8a8f98', tabs: [
     { tabname: 'Details', class: 'DepictionStackView', views: [
-      mark([item.line, ...item.text].join('\n\n')),
+      ...(item.about ? [{ class: 'DepictionTableButtonView', title: `About ${item.name}`, action: item.about }] : [mark([item.line, ...item.text].join('\n\n'))]),
       ...(item.parts.length ? [line, mark(item.parts.map(([name, rows]) => `**${name}**\n\n${rows.map((row) => `- ${row}`).join('\n')}`).join('\n\n'))] : []),
       line, cell('Version', item.vers), cell('Needs', item.needs), cell('Jailbreak', item.debs.map((one) => jail[one.Architecture]).join(', ')), cell('Developer', 'x6x3'),
       ...(item.source ? [{ class: 'DepictionTableButtonView', title: 'Source on GitHub', action: item.source }] : []),
-      ...(item.about ? [{ class: 'DepictionTableButtonView', title: `About ${item.name}`, action: item.about }] : []),
       ...(item.note ? [mark(item.note)] : [])] },
     { tabname: 'Changes', class: 'DepictionStackView', views: [mark(item.log.map(([vers, body]) => `**${vers}**\n\n${body}`).join('\n\n'))] },
   ] }, null, 2) + '\n');

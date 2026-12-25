@@ -40,6 +40,11 @@
           "class": "DepictionTableTextView",
           "title": "Developer",
           "text": "x6x3"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source on GitHub",
+          "action": "https://github.com/x6x3/Hexiar"
         }
       ]
     },

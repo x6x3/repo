@@ -45,7 +45,8 @@
         "1.0",
         "First release."
       ]
-    ]
+    ],
+    "source": "https://github.com/x6x3/Hexiar"
   },
   {
     "id": "com.x6x3.raigram",

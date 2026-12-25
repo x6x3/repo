@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.2.0",
+        "Network tab shows GraphQL names and uses less memory."
+      ],
+      [
         "1.1.0",
         "Search and edit values in memory, and fewer crashes."
       ],

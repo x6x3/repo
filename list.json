@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.1.0",
+        "Search and edit values in memory, and fewer crashes."
+      ],
+      [
         "1.0.5",
         "Auto-trace: record, play, stop, and get one zip."
       ],

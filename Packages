@@ -1,13 +1,13 @@
 Package: com.x6x3.hexiar
-Version: 1.0
+Version: 1.0.1
 Architecture: iphoneos-arm64e
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.0_iphoneos-arm64e.deb
-Size: 934816
-MD5sum: 1f07530f469d119839e600caa79fff51
-SHA1: e0feef2e8e1974db54e85b8227e017cdb811afe3
-SHA256: 59c15b7e2a33b7bc5898d4571b60d57d5a53aefc649597aaa7d470a6d2278ff6
+Filename: debs/Hexiar_1.0.1_iphoneos-arm64e.deb
+Size: 1199686
+MD5sum: 4fa63a66d0b21e461063571f5f39142c
+SHA1: 01ad27d1095b364c43113dc8e53b8a508f4f3a4d
+SHA256: 9ef747b5b313be79e8937bc5a858a04c2e3b720e87d1029bd2e765d285d15b2e
 Section: Tweaks
 Homepage: https://x6x3.github.io
 Description: See inside an iPhone app while it runs
@@ -18,15 +18,15 @@ Name: Hexiar
 SileoDepiction: https://x6x3.github.io/repo/hexiar.json
 
 Package: com.x6x3.hexiar
-Version: 1.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.0_iphoneos-arm64.deb
-Size: 934854
-MD5sum: 5b57fffebabb4725f1e77eff4519145e
-SHA1: b2791cb7fe718029bfeb0d387896ab0b84b1e4f6
-SHA256: 3d94372bd22389765469aaa98f8cf6703da8fb757f8d6841bd3e92f384da9ecd
+Filename: debs/Hexiar_1.0.1_iphoneos-arm64.deb
+Size: 1199730
+MD5sum: 36e3d076b951794ed4aa4ac2e0b45e19
+SHA1: e1f8e4d717427d00aac6b8690e1c9171cbbc69af
+SHA256: 54cb556d5e57c65fd1cc1de456b278cb6519d81a3f9e06ce44e245a8a5124f4f
 Section: Tweaks
 Homepage: https://x6x3.github.io
 Description: See inside an iPhone app while it runs
@@ -37,15 +37,15 @@ Name: Hexiar
 SileoDepiction: https://x6x3.github.io/repo/hexiar.json
 
 Package: com.x6x3.hexiar
-Version: 1.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.0_iphoneos-arm.deb
-Size: 934816
-MD5sum: 7c3569773e7343951e51d23c9ad964cd
-SHA1: 59a6fa289f5ce4714391dee5a242c1ffabb8d7ee
-SHA256: bebc311a30e7cc3346c1e781b5295856d4c0cb9f9f3f1c5bab7ba63887854ac7
+Filename: debs/Hexiar_1.0.1_iphoneos-arm.deb
+Size: 1199686
+MD5sum: b46cedb9a47a25fb38fb738752be8287
+SHA1: ada5418cd6ce5f41661ff5e3ec8e7f39fe8db804
+SHA256: e84c926002cd1ed60d428f92beb17d21119132e29cfdabcb8a15548a3dc7cd2d
 Section: Tweaks
 Homepage: https://x6x3.github.io
 Description: See inside an iPhone app while it runs

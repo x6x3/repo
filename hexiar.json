@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Dump**\n\n- Classes, methods, offsets and views.\n\n**Record**\n\n- Calls, touches and screens, live.\n\n**Network**\n\n- Requests and their answers.\n\n**Views**\n\n- Tap one, then change it.\n\n**Files**\n\n- Browse and edit what the app keeps."
+          "markdown": "**Dump**\n\n- Classes, methods, offsets and views.\n- Unity, React Native, Flutter, Xamarin, Cordova, C++ and Swift apps too.\n\n**Record**\n\n- Calls, touches and screens, live.\n\n**Network**\n\n- Requests and their answers.\n\n**Views**\n\n- Tap one, then change it.\n\n**Files**\n\n- Browse and edit what the app keeps."
         },
         {
           "class": "DepictionSeparatorView"
@@ -24,7 +24,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0"
+          "text": "1.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -54,7 +54,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0**\n\nFirst release."
+          "markdown": "**1.0.1**\n\nDumps more kinds of apps.\n\n**1.0**\n\nFirst release."
         }
       ]
     }

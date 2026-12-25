@@ -11,7 +11,8 @@
       [
         "Dump",
         [
-          "Classes, methods, offsets and views."
+          "Classes, methods, offsets and views.",
+          "Unity, React Native, Flutter, Xamarin, Cordova, C++ and Swift apps too."
         ]
       ],
       [
@@ -41,6 +42,10 @@
     ],
     "needs": "iOS 15 or later",
     "log": [
+      [
+        "1.0.1",
+        "Dumps more kinds of apps."
+      ],
       [
         "1.0",
         "First release."

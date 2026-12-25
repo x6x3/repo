@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.0.4",
+        "New Trace screen: hooks, memory watch and value finders."
+      ],
+      [
         "1.0.3",
         "Lighter recording, with auto-save."
       ],

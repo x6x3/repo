@@ -1,3 +1,60 @@
+Package: com.x6x3.hexiar
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Hexiar_1.0_iphoneos-arm64e.deb
+Size: 934816
+MD5sum: 1f07530f469d119839e600caa79fff51
+SHA1: e0feef2e8e1974db54e85b8227e017cdb811afe3
+SHA256: 59c15b7e2a33b7bc5898d4571b60d57d5a53aefc649597aaa7d470a6d2278ff6
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.hexiar
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Hexiar_1.0_iphoneos-arm64.deb
+Size: 934854
+MD5sum: 5b57fffebabb4725f1e77eff4519145e
+SHA1: b2791cb7fe718029bfeb0d387896ab0b84b1e4f6
+SHA256: 3d94372bd22389765469aaa98f8cf6703da8fb757f8d6841bd3e92f384da9ecd
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.hexiar
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Hexiar_1.0_iphoneos-arm.deb
+Size: 934816
+MD5sum: 7c3569773e7343951e51d23c9ad964cd
+SHA1: 59a6fa289f5ce4714391dee5a242c1ffabb8d7ee
+SHA256: bebc311a30e7cc3346c1e781b5295856d4c0cb9f9f3f1c5bab7ba63887854ac7
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+
 Package: com.x6x3.raigram
 Version: 13.5-2
 Architecture: iphoneos-arm64e

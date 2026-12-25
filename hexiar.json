@@ -1,0 +1,57 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#8a8f98",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "See inside an iPhone app while it runs.\n\nHold three fingers in any app to open it. Do it again to put it away."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Dump**\n\n- Classes, methods, offsets and views.\n\n**Record**\n\n- Calls, touches and screens, live.\n\n**Network**\n\n- Requests and their answers.\n\n**Views**\n\n- Tap one, then change it.\n\n**Files**\n\n- Browse and edit what the app keeps."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Needs",
+          "text": "iOS 15 or later"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless, Rootful, RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "x6x3"
+        }
+      ]
+    },
+    {
+      "tabname": "Changes",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0**\n\nFirst release."
+        }
+      ]
+    }
+  ]
+}

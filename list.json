@@ -1,5 +1,53 @@
 [
   {
+    "id": "com.x6x3.hexiar",
+    "slug": "hexiar",
+    "kind": "tweak",
+    "line": "See inside an iPhone app while it runs.",
+    "text": [
+      "Hold three fingers in any app to open it. Do it again to put it away."
+    ],
+    "parts": [
+      [
+        "Dump",
+        [
+          "Classes, methods, offsets and views."
+        ]
+      ],
+      [
+        "Record",
+        [
+          "Calls, touches and screens, live."
+        ]
+      ],
+      [
+        "Network",
+        [
+          "Requests and their answers."
+        ]
+      ],
+      [
+        "Views",
+        [
+          "Tap one, then change it."
+        ]
+      ],
+      [
+        "Files",
+        [
+          "Browse and edit what the app keeps."
+        ]
+      ]
+    ],
+    "needs": "iOS 15 or later",
+    "log": [
+      [
+        "1.0",
+        "First release."
+      ]
+    ]
+  },
+  {
     "id": "com.x6x3.raigram",
     "slug": "raigram",
     "kind": "app",

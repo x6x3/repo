@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.0.3",
+        "Lighter recording, with auto-save."
+      ],
+      [
         "1.0.2",
         "Better network capture, with HAR export."
       ],

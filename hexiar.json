@@ -24,7 +24,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.1"
+          "text": "1.0.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -54,7 +54,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.1**\n\nDumps more kinds of apps.\n\n**1.0**\n\nFirst release."
+          "markdown": "**1.0.2**\n\nBetter network capture, with HAR export.\n\n**1.0.1**\n\nDumps more kinds of apps.\n\n**1.0**\n\nFirst release."
         }
       ]
     }

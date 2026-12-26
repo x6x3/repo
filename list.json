@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.5",
+        "Dynamic Dump: full live analysis into one zip, with new settings."
+      ],
+      [
         "1.4",
         "New IL2CPP tools: method tracing, field watches and hook generator."
       ],

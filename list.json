@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.4",
+        "New IL2CPP tools: method tracing, field watches and hook generator."
+      ],
+      [
         "1.3.3",
         "IL2CPP Live is lighter, with Light and Full modes."
       ],

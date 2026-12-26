@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.3.2",
+        "IL2CPP Live: record field changes and label them."
+      ],
+      [
         "1.3.1",
         "Deeper IL2CPP inspection: full class dump, singletons and live objects."
       ],

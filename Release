@@ -6,22 +6,22 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Tweaks and apps by x6x3
-Date: Sat, 26 Dec 2026 05:10:08 UTC
+Date: Sat, 26 Dec 2026 13:46:05 UTC
 MD5Sum:
- ae654200872b5b4915d16775d0256a35 7512 Packages
- a6db74a98ea5bb34966174de89f69a5c 1714 Packages.gz
- d71f1febce50e12bc0c74d67177a0350 1917 Packages.bz2
- a4312ea18c633e596907f4e979838589 1688 Packages.xz
- 300f527f8038cd3ba0c9296b49360f5a 1631 Packages.zst
+ 06138050fb98d81e2f84e4779e5d055b 7524 Packages
+ 62b2a66b4b803446c316c84838a1badc 1717 Packages.gz
+ fd5ce1e5319fed2a2702c18a0b37c174 1909 Packages.bz2
+ dcfcca2979b33ee89e64d572dbe82344 1688 Packages.xz
+ fc7fd2a4296dc9ab1664043d98f67fa8 1635 Packages.zst
 SHA1:
- fd30f90e20b5eebc3d7fb45bd73be180ef876960 7512 Packages
- 6b49f3eafe8f02d9202fbb41953629a2d5cc3805 1714 Packages.gz
- 1b51c28c3c1eea2f76710ffcd8db336f61ade72d 1917 Packages.bz2
- 2794a3870bb11fc0000792ab57fc098f04b24244 1688 Packages.xz
- 4b2d6ce6b1e9fb1c230e9d45fe770c6067724a5c 1631 Packages.zst
+ bcc89f25cff2e20f643abfd41724eff53b679d1e 7524 Packages
+ ecc53f94c84582dc5b25fe05af786e8ad62260a5 1717 Packages.gz
+ 7e34094a2c7fb8520d31b5cfdf40e7bf661a3c63 1909 Packages.bz2
+ 7d759b9f9bb2f385cd4d7bb07e914461a716acce 1688 Packages.xz
+ 8a18e84897e13f05bbdb16a4c4b4e202aa8f788e 1635 Packages.zst
 SHA256:
- 01c6d7cdbb56016fd1544f1ab4070245efd9fef5f25b02a9a3fa62028959f072 7512 Packages
- 99d1e8f7f0c787afe3ec2cbc4b8f68d1db71fcf5c6608288fe4f6fa8e25814ea 1714 Packages.gz
- f0e320ca3214425a10a2b5249dde97431b7cbe1a1a62ed38fcd91bd889c42134 1917 Packages.bz2
- bd72dceaeb2092f11c9fd6d9c885cb8a4f6c0b1eca5a58000f92ca04d8f43fd7 1688 Packages.xz
- f742b29c2cbac27737833c473bd82fe1da7b9328417dca162b18f9fd39e4c28a 1631 Packages.zst
+ a6a3630bdab740ec14c9b132ce6398c21531092fa3a3fea1e78b4c84a499d2d3 7524 Packages
+ 5744fef4ec6152fee9b57bb70e3c1d1e11a5e0ee68a3141fec2c5c6b519bf32e 1717 Packages.gz
+ 9eef14584a68a8160d7c5f41d4c4aad485e95a1e2f3f5206f0fbc6e8efcaa69b 1909 Packages.bz2
+ 8bf37d86a89854c65eadf1222ca0c61a15778ff6fa875d6dd4ce4b1a70ea7d41 1688 Packages.xz
+ 918d78f29a7d378ce0e132bd368905f9182bf2083b8547d3eea663151a690acb 1635 Packages.zst

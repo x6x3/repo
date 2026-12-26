@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.5.1",
+        "Fewer crashes at launch and longer recordings."
+      ],
+      [
         "1.5",
         "Dynamic Dump: full live analysis into one zip, with new settings."
       ],

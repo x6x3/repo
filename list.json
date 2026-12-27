@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.6",
+        "Crash guards around IL2CPP analysis."
+      ],
+      [
         "1.5.1",
         "Fewer crashes at launch and longer recordings."
       ],

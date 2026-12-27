@@ -43,6 +43,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.6.1",
+        "Fixes crashes from updates sent off the main thread."
+      ],
+      [
         "1.6",
         "Crash guards around IL2CPP analysis."
       ],

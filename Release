@@ -1,21 +1,21 @@
 Origin: x6x3
-Label: x6x3
+Label: x6x3 Repo
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: Tweaks and apps by x6x3
-Date: Mon, 28 Dec 2026 16:08:45 UTC
+Description: x6x3 Cydia/Sileo Repository
+Date: Mon, 28 Dec 2026 16:13:02 UTC
 MD5Sum:
- fcd08709a1eb17cd2723cf38a0a799a1 9484 Packages
- 8a22361ff5b964b60b471c60b565bdef 2165 Packages.gz
- 62f2706ab3a04030f9a6539e004908a8 2328 Packages.bz2
+ 98ead8c38334ad4a67fe27d6277a50c1 2733 Packages
+ b1c8111c677496c84c39847fd47d98d5 998 Packages.gz
+ 4a1cb62f3ef2f6fb4309a2a24b761627 1103 Packages.bz2
 SHA1:
- 309b6015b87c4aff20d5266ecd46efb18f020f6d 9484 Packages
- 5f2de4a40553084651f6d3811f0fa9582257605a 2165 Packages.gz
- fe165e5145642449d6a9e58d9d149786d6618b90 2328 Packages.bz2
+ f0015f6860e42d86551c26db1a95251ff8e72242 2733 Packages
+ fbaeed582d1e21e51c8ecbe15cb9a40f041856ed 998 Packages.gz
+ 0e3f2e5f62cd3a602ad278c9e9760de78f7d0954 1103 Packages.bz2
 SHA256:
- fe775e264f75864115cd53a19c7297dfcccf03eb0d2256ca626aa6aa022d30c6 9484 Packages
- e2af976a2347b3d2513303b9c03dac949dc20ce22c29dc4bf5aeb7a58d865e37 2165 Packages.gz
- ad0c1ede077ddcf60e6c5204c00a465e7bf3bf719164bebfdafaf3aab070e65c 2328 Packages.bz2
+ 29a6f3137ec9672c46f7cbdb328c02b056baf32a2fcba6139cd9eaf0d6d95380 2733 Packages
+ a145432728a057f295e93249ed5d93db070f07323ef93a257830c27a68358692 998 Packages.gz
+ 2f79e4c897b92378d0b2bed2ff16d82e057c556f41d123b83551a6009b85813b 1103 Packages.bz2

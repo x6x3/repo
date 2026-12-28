@@ -1,32 +1,5 @@
 [
   {
-    "id": "com.x6x3.novella",
-    "slug": "novella",
-    "kind": "tweak",
-    "line": "A fork of Satella with expanded SDK support and improved stability.",
-    "text": [
-      "Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, and Purchasely. Thread-safe proxies, receipt generation, per-app configuration, and stealth."
-    ],
-    "parts": [],
-    "needs": "iOS 14 or later",
-    "log": [
-      [
-        "1.0.0b-fork.6",
-        "Transparent overlay button, landscape scroll fix, proper Sileo assets."
-      ],
-      [
-        "1.0.0b-fork.5",
-        "Novella logo on the floating button. App picker with Whitelist Mode in Settings. Stronger IAP and receipt hooks."
-      ],
-      [
-        "1.0.0b-fork.4",
-        "Initial fork based on Satella 2 with added SDK support and stability improvements."
-      ]
-    ],
-    "source": "https://github.com/x6x3/Novella",
-    "banner": "https://x6x3.github.io/repo/icons/novella-banner.png"
-  },
-  {
     "id": "com.x6x3.hexiar",
     "slug": "hexiar",
     "kind": "tweak",

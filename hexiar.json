@@ -34,7 +34,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Jailbreak",
-          "text": "Rootful"
+          "text": "Rootless, Rootful, RootHide"
         },
         {
           "class": "DepictionTableTextView",

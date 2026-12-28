@@ -1,0 +1,269 @@
+Package: com.x6x3.hexiar
+Version: 1.7.1
+Architecture: iphoneos-arm
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./Hexiar_1.7.1_iphoneos-arm.deb
+Size: 2724680
+MD5sum: 1f7a61dec4bd704fe6ca9f31e27d0aaf
+SHA1: 5f8fb56664f9068e7314ab9b89688990b9898ae9
+SHA256: 84a4c5345b171ad4e3ef7e5afde5e7cc8fce5b418da25fbc33f123108ee8208f
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.hexiar
+Version: 1.7.1
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./Hexiar_1.7.1_iphoneos-arm64e.deb
+Size: 2724676
+MD5sum: f79a63323757e122ed46392b97207e33
+SHA1: 1cbdb2552de78cdf4ba48e75be6af066bead7f9d
+SHA256: ae0b6cd1fd07c16f26d4c07b31df787193191d2a8eb68d934248b75487af180e
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.hexiar
+Version: 1.7.1
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./Hexiar_1.7.1_iphoneos-arm64.deb
+Size: 2724728
+MD5sum: 52de4faebc827a622dcd767a340fc454
+SHA1: 5bcd7284d7597c48862330476f42a4d8bee79887
+SHA256: b3502e410612fabea2ed3f2e4ac633c921a62e3dab6935f052e459514fa51964
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.5
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: ./Novella_1.0.0b-fork.5_rootless.deb
+Size: 78388
+MD5sum: 40d0f6fea82d928eaf7d3647c67af3fd
+SHA1: ddb933ef8b8da503f82a069ac625cc9dbf007429
+SHA256: 211a8eadabfddd045047002af5682f16fee0d3534209314deab77ce93267b54f
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://raw.githubusercontent.com/x6x3/Novella/emt/icon-small.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.5
+Architecture: iphoneos-arm64e
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: ./Novella_1.0.0b-fork.5_roothide.deb
+Size: 78388
+MD5sum: 9d603e4ff37a4ee94356a0b20a1056b5
+SHA1: 2d3c17fd5571d7540fc5f3016b9585385cd1e538
+SHA256: dbe227d9cedff793ba262daecb6438e0eaf31e8c84c62a6f3043b6057523f099
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://raw.githubusercontent.com/x6x3/Novella/emt/icon-small.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.5
+Architecture: iphoneos-arm
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: ./Novella_1.0.0b-fork.5_rootful.deb
+Size: 78564
+MD5sum: 88835712678e3f5e878bdcb8fa2496ed
+SHA1: f40463107b83c2d8d6c7291e002883810035e625
+SHA256: 00d6cf98af5dba2065773d4411442ceeb99f3342ee4dc3044dd7fec24144586c
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://raw.githubusercontent.com/x6x3/Novella/emt/icon-small.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.raigram
+Version: 13.5-2
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Installed-Size: 233236
+Depends: firmware (>= 15.0)
+Filename: ./Raigram_13.5_iphoneos-arm64e.deb
+Size: 69434888
+MD5sum: b0c6af74dc5992b1d2a664eea18fd17b
+SHA1: 02fb407bd2fa3ee86f87cdfdf58be57984696e68
+SHA256: 32bc5c5a0e54aa72c7851bf8995fbd5ba4be539d3ba2dc8e1d3c1c7ec03a5ff2
+Section: Applications
+Homepage: https://x6x3.github.io
+Description: About Raigram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigram.html
+Icon: https://x6x3.github.io/repo/icons/raigram.png
+Name: Raigram
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
+
+Package: com.x6x3.raigram
+Version: 13.5-2
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Installed-Size: 233236
+Depends: firmware (>= 15.0)
+Filename: ./Raigram_13.5_iphoneos-arm64.deb
+Size: 69453408
+MD5sum: d812b9327bf91dc7b04b0ec2d1909862
+SHA1: 5ecd88211970a6217838657c6380c4b6bbc0c383
+SHA256: 18957191f3c464dc73dbfa607eaaf2e166d7331f12c0c30a0897d584a702448d
+Section: Applications
+Homepage: https://x6x3.github.io
+Description: About Raigram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigram.html
+Icon: https://x6x3.github.io/repo/icons/raigram.png
+Name: Raigram
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
+
+Package: com.x6x3.raigram
+Version: 13.5-2
+Architecture: iphoneos-arm
+Maintainer: Ali Al-Sharif
+Installed-Size: 233236
+Depends: firmware (>= 15.0)
+Filename: ./Raigram_13.5_iphoneos-arm.deb
+Size: 69435236
+MD5sum: a8a00b6d5dafcca3b2edb4797b500875
+SHA1: aa2190c884110cb9782a8bb1dfb4a053100ce32f
+SHA256: f17000e5aefa2e22908859b5318f2050a3116f887a09ff61af5123a92674c0d9
+Section: Applications
+Homepage: https://x6x3.github.io
+Description: About Raigram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigram.html
+Icon: https://x6x3.github.io/repo/icons/raigram.png
+Name: Raigram
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
+
+Package: com.x6x3.raigramlite
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Filename: ./RaigramLite_1.0_iphoneos-arm64.deb
+Size: 120728
+MD5sum: 1b89de4cbfe2dc3d4d32f87b25519872
+SHA1: f923f6a34557b1bba3434038a24f780afa743898
+SHA256: d91f31ccbe170d116632c9dd3ae211e3591d421f36af0269a682374757bde4e9
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Name: Raigram Lite
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
+
+Package: com.x6x3.raigramlite
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Filename: ./RaigramLite_1.0_iphoneos-arm.deb
+Size: 120688
+MD5sum: 0e2843e9ae01b4e09924be5ab89442af
+SHA1: 4f2843c58e982683b2f4ae4125776fd91dcca0f9
+SHA256: 8c255d4dc5ccf3f765886639f5690c6d823de4e90eae0003e9d04f2254e9603b
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Name: Raigram Lite
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
+
+Package: com.x6x3.raigramlite
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Filename: ./RaigramLite_1.0_iphoneos-arm64e.deb
+Size: 120690
+MD5sum: d3ac4cb3ebae88dea9f8615f6f2a376c
+SHA1: bc48870e317eb08d36021f5705ee37a1496fbdb3
+SHA256: f804e9a30b71052528fcdccf095515f76b4746a2ba467e2934e0cdf483ce2b79
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Name: Raigram Lite
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
+
+Package: com.x6x3.teleunlimt
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: mobilesubstrate
+Filename: ./com.x6x3.teleunlimt_1.0_iphoneos-arm64.deb
+Size: 12448
+MD5sum: 93dd1496b0de4dfdd7cbdf4a118d5d19
+SHA1: 82b17baa9152f86e180956a1b142df1c5f6d0ce2
+SHA256: 859506645627a2a7e76f7a9b89938a973d1552bfc7c13a261f86e59e56b72cb1
+Section: Tweaks
+Homepage: https://github.com/x6x3/TeleUnlimt
+Description: Add unlimited accounts in Telegram
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/teleunlimt.html
+Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
+Name: Unlimited accs for Telegram
+Sileodepiction: https://x6x3.github.io/repo/teleunlimt.json
+
+Package: com.x6x3.teleunlimt
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: x6x3
+Depends: mobilesubstrate
+Filename: ./com.x6x3.teleunlimt_1.0_iphoneos-arm.deb
+Size: 12412
+MD5sum: 0a0a3fa9fc84ea2b5e79870b3377d29d
+SHA1: fd5af8148d2d747b9cc88b72c28d977228b32668
+SHA256: 17b5bde4e590eff8773a68f318beaf2e3c71173d0df0197aa8e3e46906bd23b1
+Section: Tweaks
+Homepage: https://github.com/x6x3/TeleUnlimt
+Description: Add unlimited accounts in Telegram
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/teleunlimt.html
+Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
+Name: Unlimited accs for Telegram
+Sileodepiction: https://x6x3.github.io/repo/teleunlimt.json
+

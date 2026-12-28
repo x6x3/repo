@@ -17,7 +17,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0b-fork.1"
+          "text": "1.0.0b-fork.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -47,7 +47,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0b-fork.1**\n\nInitial fork based on Satella 2 with added SDK support and stability improvements."
+          "markdown": "**1.0.0b-fork.4**\n\nInitial fork based on Satella 2 with added SDK support and stability improvements."
         }
       ]
     }

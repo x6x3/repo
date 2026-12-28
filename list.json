@@ -11,7 +11,7 @@
     "needs": "iOS 14 or later",
     "log": [
       [
-        "1.0.0b-fork.1",
+        "1.0.0b-fork.4",
         "Initial fork based on Satella 2 with added SDK support and stability improvements."
       ]
     ],

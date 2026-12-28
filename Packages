@@ -1,51 +1,51 @@
 Package: com.x6x3.hexiar
-Version: 1.7
-Architecture: iphoneos-arm64e
-Maintainer: Ali Al-Sharif
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.7_iphoneos-arm64e.deb
-Size: 2725536
-MD5sum: 8209991702d9311e071dbf2856cdf0d1
-SHA1: f8b9b673b1a82f9c1bd03e38c28751e3975270cc
-SHA256: dbba6f01c7c79905899615f4921079c8fbeee90b1f5106792893d378941b6dc7
-Section: Tweaks
-Homepage: https://x6x3.github.io
-Description: See inside an iPhone app while it runs
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/hexiar.html
-Icon: https://x6x3.github.io/repo/icons/hexiar.png
-Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
-
-Package: com.x6x3.hexiar
-Version: 1.7
-Architecture: iphoneos-arm64
-Maintainer: Ali Al-Sharif
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.7_iphoneos-arm64.deb
-Size: 2725598
-MD5sum: 606afed8952ffa51f9fe4c8ee00a07fa
-SHA1: bcbfcd6a2c70afd2931579fbc988511e1fb38633
-SHA256: 34e3e275d02bd7bd046f80e6c9eeb6d9d557a94faae422833b6997d22c548cc7
-Section: Tweaks
-Homepage: https://x6x3.github.io
-Description: See inside an iPhone app while it runs
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/hexiar.html
-Icon: https://x6x3.github.io/repo/icons/hexiar.png
-Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
-
-Package: com.x6x3.hexiar
-Version: 1.7
+Version: 1.7.1
 Architecture: iphoneos-arm
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.7_iphoneos-arm.deb
-Size: 2725534
-MD5sum: 821f88e8ec90c1f43b61f3ed7c4ef0d0
-SHA1: 891678b584b7129f1cecbd38a079e589bc9886c9
-SHA256: 650f71cea7927db2fe61a8ddf7cd6a1001ae086ed2d78e4fda957162cc0a68b2
+Filename: debs/Hexiar_1.7.1_iphoneos-arm.deb
+Size: 2724680
+MD5sum: 1f7a61dec4bd704fe6ca9f31e27d0aaf
+SHA1: 5f8fb56664f9068e7314ab9b89688990b9898ae9
+SHA256: 84a4c5345b171ad4e3ef7e5afde5e7cc8fce5b418da25fbc33f123108ee8208f
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.hexiar
+Version: 1.7.1
+Architecture: iphoneos-arm64e
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Hexiar_1.7.1_iphoneos-arm64e.deb
+Size: 2724676
+MD5sum: f79a63323757e122ed46392b97207e33
+SHA1: 1cbdb2552de78cdf4ba48e75be6af066bead7f9d
+SHA256: ae0b6cd1fd07c16f26d4c07b31df787193191d2a8eb68d934248b75487af180e
+Section: Tweaks
+Homepage: https://x6x3.github.io
+Description: See inside an iPhone app while it runs
+Author: Ali Al-Sharif
+Depiction: https://x6x3.github.io/repo/hexiar.html
+Icon: https://x6x3.github.io/repo/icons/hexiar.png
+Name: Hexiar
+SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.hexiar
+Version: 1.7.1
+Architecture: iphoneos-arm64
+Maintainer: Ali Al-Sharif
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/Hexiar_1.7.1_iphoneos-arm64.deb
+Size: 2724728
+MD5sum: 52de4faebc827a622dcd767a340fc454
+SHA1: 5bcd7284d7597c48862330476f42a4d8bee79887
+SHA256: b3502e410612fabea2ed3f2e4ac633c921a62e3dab6935f052e459514fa51964
 Section: Tweaks
 Homepage: https://x6x3.github.io
 Description: See inside an iPhone app while it runs

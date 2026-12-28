@@ -92,6 +92,10 @@
     "needs": "iOS 15 or later",
     "log": [
       [
+        "1.7.1",
+        "Fixes crashes when capturing a screen or saving data."
+      ],
+      [
         "1.7",
         "Redesigned panel, Memory Watcher, and progress for exports."
       ],

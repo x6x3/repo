@@ -55,24 +55,6 @@ Icon: https://x6x3.github.io/repo/icons/hexiar.png
 Name: Hexiar
 SileoDepiction: https://x6x3.github.io/repo/hexiar.json
 
-Package: com.x6x3.novella
-Version: 1.0.0b-fork.7
-Architecture: iphoneos-arm
-Maintainer: x6x3
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/Novella_1.0.0b-fork.7_rootful.deb
-Size: 73052
-MD5sum: 6d717cf82cab50967dd3df97b89b167d
-SHA1: 4f3945d5d0497dd4fd561e6221884f64605e8ed8
-SHA256: 3aa681dca9836b7b18afab351901a306ae551c60ba5c989c72ad73732c530da1
-Section: Tweaks
-Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
-Author: x6x3
-Depiction: https://x6x3.github.io/repo/novella.html
-Icon: https://x6x3.github.io/repo/icons/novella.png
-Name: Novella
-SileoDepiction: https://x6x3.github.io/repo/novella.json
-
 Package: com.x6x3.raigram
 Version: 13.5-2
 Architecture: iphoneos-arm64e
@@ -232,15 +214,15 @@ Name: Unlimited accs for Telegram
 SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
 
 Package: com.x6x3.novella
-Version: 1.0.0b-fork.7
-Architecture: iphoneos-arm64
+Version: 1.0.0b-fork.8
+Architecture: iphoneos-arm
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/Novella_1.0.0b-fork.7_rootless.deb
-Size: 72960
-MD5sum: 441fa1478c5a8889eb80b8bd2eedf5ad
-SHA1: 19f4ad14170d2d791c1c1bc32fd936a2759f915a
-SHA256: 618e974b10536f4342aab1c31573961c18394e9840cc4969413ceb57a8acfcc5
+Filename: debs/Novella_1.0.0b-fork.8_rootful.deb
+Size: 73924
+MD5sum: 0aeed98d79e3c69d217892e8d62008c7
+SHA1: 01de6b418125528227452dec822c105b40407e2d
+SHA256: e39f2239be9b34c816a630feacc6e66daec438d5749071ae230e424932e02c5f
 Section: Tweaks
 Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
 Author: x6x3
@@ -250,15 +232,33 @@ Name: Novella
 Sileodepiction: https://x6x3.github.io/repo/novella.json
 
 Package: com.x6x3.novella
-Version: 1.0.0b-fork.7
+Version: 1.0.0b-fork.8
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/Novella_1.0.0b-fork.8_rootless.deb
+Size: 73828
+MD5sum: 4c19836bb1fbece612c265d38f8d2175
+SHA1: f1a2634a11e3980be3bacfade4c56e75bff3fce7
+SHA256: 05a3790ac8f048118738ae9fd3d80e873517096aaa93c4ff84ecaf192f8bbe71
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.8
 Architecture: iphoneos-arm64e
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/Novella_1.0.0b-fork.7_roothide.deb
-Size: 72964
-MD5sum: 4975dc01ec7b829afb39b58538297469
-SHA1: a7fb6871a5de7e08ed5ec69125ea057c386ed91c
-SHA256: b0f00f4cc5be2c4237e3941105afe5dc6a533ff04c21d462e346ea747916b75d
+Filename: debs/Novella_1.0.0b-fork.8_roothide.deb
+Size: 73828
+MD5sum: 129310cb047c74074fd7e5ae961a67e7
+SHA1: 0d378168ef2d2216d672242180900cf8cf983c9a
+SHA256: 34dece1f5159502029713c647d16dc13005a7231909b47ec44c99c66fdf25329
 Section: Tweaks
 Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
 Author: x6x3

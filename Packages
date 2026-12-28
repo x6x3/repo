@@ -3,7 +3,7 @@ Version: 1.7.1
 Architecture: iphoneos-arm
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./Hexiar_1.7.1_iphoneos-arm.deb
+Filename: debs/Hexiar_1.7.1_iphoneos-arm.deb
 Size: 2724680
 MD5sum: 1f7a61dec4bd704fe6ca9f31e27d0aaf
 SHA1: 5f8fb56664f9068e7314ab9b89688990b9898ae9
@@ -22,7 +22,7 @@ Version: 1.7.1
 Architecture: iphoneos-arm64e
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./Hexiar_1.7.1_iphoneos-arm64e.deb
+Filename: debs/Hexiar_1.7.1_iphoneos-arm64e.deb
 Size: 2724676
 MD5sum: f79a63323757e122ed46392b97207e33
 SHA1: 1cbdb2552de78cdf4ba48e75be6af066bead7f9d
@@ -41,7 +41,7 @@ Version: 1.7.1
 Architecture: iphoneos-arm64
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./Hexiar_1.7.1_iphoneos-arm64.deb
+Filename: debs/Hexiar_1.7.1_iphoneos-arm64.deb
 Size: 2724728
 MD5sum: 52de4faebc827a622dcd767a340fc454
 SHA1: 5bcd7284d7597c48862330476f42a4d8bee79887
@@ -60,7 +60,7 @@ Version: 1.0.0b-fork.6
 Architecture: iphoneos-arm64e
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: ./Novella_1.0.0b-fork.6_roothide.deb
+Filename: debs/Novella_1.0.0b-fork.6_roothide.deb
 Size: 69248
 MD5sum: 27fcd8aac10d4c30bae23afc67aa5ae2
 SHA1: 9ee8849abfd2a4fd89bd05c148a69c2d7cf494ce
@@ -78,7 +78,7 @@ Version: 1.0.0b-fork.6
 Architecture: iphoneos-arm64
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: ./Novella_1.0.0b-fork.6_rootless.deb
+Filename: debs/Novella_1.0.0b-fork.6_rootless.deb
 Size: 69248
 MD5sum: 9bee8f1bbcc660a4f466a779ce05af49
 SHA1: 24eb6bca26b7be4a7b318242e9e42fae5f726147
@@ -96,7 +96,7 @@ Version: 1.0.0b-fork.6
 Architecture: iphoneos-arm
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: ./Novella_1.0.0b-fork.6_rootful.deb
+Filename: debs/Novella_1.0.0b-fork.6_rootful.deb
 Size: 69248
 MD5sum: d6431a92e0221464373914d0b0e4b484
 SHA1: 71ce3be408ef6c219c6b8e3ae328b9119ba2a9ca
@@ -115,7 +115,7 @@ Architecture: iphoneos-arm64e
 Maintainer: Ali Al-Sharif
 Installed-Size: 233236
 Depends: firmware (>= 15.0)
-Filename: ./Raigram_13.5_iphoneos-arm64e.deb
+Filename: debs/Raigram_13.5_iphoneos-arm64e.deb
 Size: 69434888
 MD5sum: b0c6af74dc5992b1d2a664eea18fd17b
 SHA1: 02fb407bd2fa3ee86f87cdfdf58be57984696e68
@@ -135,7 +135,7 @@ Architecture: iphoneos-arm64
 Maintainer: Ali Al-Sharif
 Installed-Size: 233236
 Depends: firmware (>= 15.0)
-Filename: ./Raigram_13.5_iphoneos-arm64.deb
+Filename: debs/Raigram_13.5_iphoneos-arm64.deb
 Size: 69453408
 MD5sum: d812b9327bf91dc7b04b0ec2d1909862
 SHA1: 5ecd88211970a6217838657c6380c4b6bbc0c383
@@ -155,7 +155,7 @@ Architecture: iphoneos-arm
 Maintainer: Ali Al-Sharif
 Installed-Size: 233236
 Depends: firmware (>= 15.0)
-Filename: ./Raigram_13.5_iphoneos-arm.deb
+Filename: debs/Raigram_13.5_iphoneos-arm.deb
 Size: 69435236
 MD5sum: a8a00b6d5dafcca3b2edb4797b500875
 SHA1: aa2190c884110cb9782a8bb1dfb4a053100ce32f
@@ -175,7 +175,7 @@ Architecture: iphoneos-arm64
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: com.x6x3.teleunlimt
-Filename: ./RaigramLite_1.0_iphoneos-arm64.deb
+Filename: debs/RaigramLite_1.0_iphoneos-arm64.deb
 Size: 120728
 MD5sum: 1b89de4cbfe2dc3d4d32f87b25519872
 SHA1: f923f6a34557b1bba3434038a24f780afa743898
@@ -195,7 +195,7 @@ Architecture: iphoneos-arm
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: com.x6x3.teleunlimt
-Filename: ./RaigramLite_1.0_iphoneos-arm.deb
+Filename: debs/RaigramLite_1.0_iphoneos-arm.deb
 Size: 120688
 MD5sum: 0e2843e9ae01b4e09924be5ab89442af
 SHA1: 4f2843c58e982683b2f4ae4125776fd91dcca0f9
@@ -215,7 +215,7 @@ Architecture: iphoneos-arm64e
 Maintainer: Ali Al-Sharif
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: com.x6x3.teleunlimt
-Filename: ./RaigramLite_1.0_iphoneos-arm64e.deb
+Filename: debs/RaigramLite_1.0_iphoneos-arm64e.deb
 Size: 120690
 MD5sum: d3ac4cb3ebae88dea9f8615f6f2a376c
 SHA1: bc48870e317eb08d36021f5705ee37a1496fbdb3
@@ -234,7 +234,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: x6x3
 Depends: mobilesubstrate
-Filename: ./com.x6x3.teleunlimt_1.0_iphoneos-arm64.deb
+Filename: debs/com.x6x3.teleunlimt_1.0_iphoneos-arm64.deb
 Size: 12448
 MD5sum: 93dd1496b0de4dfdd7cbdf4a118d5d19
 SHA1: 82b17baa9152f86e180956a1b142df1c5f6d0ce2
@@ -253,7 +253,7 @@ Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: x6x3
 Depends: mobilesubstrate
-Filename: ./com.x6x3.teleunlimt_1.0_iphoneos-arm.deb
+Filename: debs/com.x6x3.teleunlimt_1.0_iphoneos-arm.deb
 Size: 12412
 MD5sum: 0a0a3fa9fc84ea2b5e79870b3377d29d
 SHA1: fd5af8148d2d747b9cc88b72c28d977228b32668

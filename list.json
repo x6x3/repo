@@ -11,6 +11,10 @@
     "needs": "iOS 14 or later",
     "log": [
       [
+        "1.0.0b-fork.6",
+        "Transparent overlay button, landscape scroll fix, proper Sileo assets."
+      ],
+      [
         "1.0.0b-fork.5",
         "Novella logo on the floating button. App picker with Whitelist Mode in Settings. Stronger IAP and receipt hooks."
       ],

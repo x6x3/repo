@@ -1,6 +1,6 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://x6x3.github.io/repo/icons/novella-header.png",
+  "headerImage": "https://x6x3.github.io/repo/icons/novella-banner.png",
   "class": "DepictionTabView",
   "tintColor": "#8a8f98",
   "tabs": [
@@ -18,7 +18,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0b-fork.5"
+          "text": "1.0.0b-fork.6"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,7 +48,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0b-fork.5**\n\nNovella logo on the floating button. App picker with Whitelist Mode in Settings. Stronger IAP and receipt hooks.\n\n**1.0.0b-fork.4**\n\nInitial fork based on Satella 2 with added SDK support and stability improvements."
+          "markdown": "**1.0.0b-fork.6**\n\nTransparent overlay button, landscape scroll fix, proper Sileo assets.\n\n**1.0.0b-fork.5**\n\nNovella logo on the floating button. App picker with Whitelist Mode in Settings. Stronger IAP and receipt hooks.\n\n**1.0.0b-fork.4**\n\nInitial fork based on Satella 2 with added SDK support and stability improvements."
         }
       ]
     }

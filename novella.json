@@ -1,6 +1,6 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://x6x3.github.io/repo/icons/novella-banner.png",
+  "headerImage": "https://x6x3.github.io/repo/icons/novella-header.png",
   "class": "DepictionTabView",
   "tintColor": "#8a8f98",
   "tabs": [

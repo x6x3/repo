@@ -18,7 +18,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0b-fork.6"
+          "text": "1.0.0b-fork.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,7 +48,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0b-fork.6**\n\nTransparent overlay button, landscape scroll fix, proper Sileo assets, app whitelist."
+          "markdown": "**1.0.0b-fork.7**\n\nPixel Gun 3D support: IL2CPP purchase hooks, Unity IAP ProcessPurchase, AppsFlyer and Unity Analytics blocking.\n\n**1.0.0b-fork.6**\n\nTransparent overlay button, landscape scroll fix, proper Sileo assets, app whitelist."
         }
       ]
     }

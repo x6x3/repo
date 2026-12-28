@@ -11,6 +11,10 @@
     "needs": "iOS 14 or later",
     "log": [
       [
+        "1.0.0b-fork.7",
+        "Pixel Gun 3D support: IL2CPP purchase hooks, Unity IAP ProcessPurchase, AppsFlyer and Unity Analytics blocking."
+      ],
+      [
         "1.0.0b-fork.6",
         "Transparent overlay button, landscape scroll fix, proper Sileo assets, app whitelist."
       ]

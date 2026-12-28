@@ -5,10 +5,8 @@ cd "$(dirname "$0")"
 dpkg-scanpackages -m debs | sed "s/^Sileodepiction:/SileoDepiction:/" > Packages
 gzip -9nc Packages > Packages.gz
 bzip2 -9c Packages > Packages.bz2
-xz -9c Packages > Packages.xz
-zstd -q -19 -c Packages > Packages.zst
 
-list='Packages Packages.gz Packages.bz2 Packages.xz Packages.zst'
+list='Packages Packages.gz Packages.bz2'
 sums() {
   echo "$1:"
   for file in $list; do

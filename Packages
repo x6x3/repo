@@ -15,45 +15,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/hexiar.html
 Icon: https://x6x3.github.io/repo/icons/hexiar.png
 Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
-
-Package: com.x6x3.hexiar
-Version: 1.7.1
-Architecture: iphoneos-arm64e
-Maintainer: Ali Al-Sharif
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.7.1_iphoneos-arm64e.deb
-Size: 2724676
-MD5sum: f79a63323757e122ed46392b97207e33
-SHA1: 1cbdb2552de78cdf4ba48e75be6af066bead7f9d
-SHA256: ae0b6cd1fd07c16f26d4c07b31df787193191d2a8eb68d934248b75487af180e
-Section: Tweaks
-Homepage: https://x6x3.github.io
-Description: See inside an iPhone app while it runs
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/hexiar.html
-Icon: https://x6x3.github.io/repo/icons/hexiar.png
-Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
-
-Package: com.x6x3.hexiar
-Version: 1.7.1
-Architecture: iphoneos-arm64
-Maintainer: Ali Al-Sharif
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/Hexiar_1.7.1_iphoneos-arm64.deb
-Size: 2724728
-MD5sum: 52de4faebc827a622dcd767a340fc454
-SHA1: 5bcd7284d7597c48862330476f42a4d8bee79887
-SHA256: b3502e410612fabea2ed3f2e4ac633c921a62e3dab6935f052e459514fa51964
-Section: Tweaks
-Homepage: https://x6x3.github.io
-Description: See inside an iPhone app while it runs
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/hexiar.html
-Icon: https://x6x3.github.io/repo/icons/hexiar.png
-Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
 
 Package: com.x6x3.novella
 Version: 1.0.0b-fork.7
@@ -61,53 +23,17 @@ Architecture: iphoneos-arm
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/Novella_1.0.0b-fork.7_rootful.deb
-Size: 73196
-MD5sum: d781ce54287bf6811c03d29bb1902dab
-SHA1: 368c4cca76c9ed0f28c55bcc92ab0486d5619966
-SHA256: 516d347ceac8c4b9a34cc98a71acaf7c1e77e8a45aa4b2039d16e3a5e0a144e4
+Size: 73052
+MD5sum: 6d717cf82cab50967dd3df97b89b167d
+SHA1: 4f3945d5d0497dd4fd561e6221884f64605e8ed8
+SHA256: 3aa681dca9836b7b18afab351901a306ae551c60ba5c989c72ad73732c530da1
 Section: Tweaks
 Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
 Author: x6x3
 Depiction: https://x6x3.github.io/repo/novella.html
 Icon: https://x6x3.github.io/repo/icons/novella.png
 Name: Novella
-SileoDepiction: https://x6x3.github.io/repo/novella.json
-
-Package: com.x6x3.novella
-Version: 1.0.0b-fork.7
-Architecture: iphoneos-arm64e
-Maintainer: x6x3
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/Novella_1.0.0b-fork.7_roothide.deb
-Size: 72840
-MD5sum: 3d5e80a62bf9d94cdc6dee267036be68
-SHA1: 37fb53c0120263cb0ae71f3b1fbe9ad2f9027692
-SHA256: 1ea9cb3d81b7624363c64d29fceb03b851ef275e2d7d1eda98881996046e037f
-Section: Tweaks
-Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
-Author: x6x3
-Depiction: https://x6x3.github.io/repo/novella.html
-Icon: https://x6x3.github.io/repo/icons/novella.png
-Name: Novella
-SileoDepiction: https://x6x3.github.io/repo/novella.json
-
-Package: com.x6x3.novella
-Version: 1.0.0b-fork.7
-Architecture: iphoneos-arm64
-Maintainer: x6x3
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/Novella_1.0.0b-fork.7_rootless.deb
-Size: 72840
-MD5sum: f68a84863648e985c0a9f2f86dc16af7
-SHA1: 09c7767fb1cbc45a04dc55c37e01d059cc902aec
-SHA256: 39e5111748bbbca874d051ed56b0ef398fe61f7537b54de53096275cb0b18950
-Section: Tweaks
-Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
-Author: x6x3
-Depiction: https://x6x3.github.io/repo/novella.html
-Icon: https://x6x3.github.io/repo/icons/novella.png
-Name: Novella
-SileoDepiction: https://x6x3.github.io/repo/novella.json
+Sileodepiction: https://x6x3.github.io/repo/novella.json
 
 Package: com.x6x3.raigram
 Version: 13.5-2
@@ -127,47 +53,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigram.html
 Icon: https://x6x3.github.io/repo/icons/raigram.png
 Name: Raigram
-SileoDepiction: https://x6x3.github.io/repo/raigram.json
-
-Package: com.x6x3.raigram
-Version: 13.5-2
-Architecture: iphoneos-arm64
-Maintainer: Ali Al-Sharif
-Installed-Size: 233236
-Depends: firmware (>= 15.0)
-Filename: debs/Raigram_13.5_iphoneos-arm64.deb
-Size: 69453408
-MD5sum: d812b9327bf91dc7b04b0ec2d1909862
-SHA1: 5ecd88211970a6217838657c6380c4b6bbc0c383
-SHA256: 18957191f3c464dc73dbfa607eaaf2e166d7331f12c0c30a0897d584a702448d
-Section: Applications
-Homepage: https://x6x3.github.io
-Description: About Raigram
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/raigram.html
-Icon: https://x6x3.github.io/repo/icons/raigram.png
-Name: Raigram
-SileoDepiction: https://x6x3.github.io/repo/raigram.json
-
-Package: com.x6x3.raigram
-Version: 13.5-2
-Architecture: iphoneos-arm
-Maintainer: Ali Al-Sharif
-Installed-Size: 233236
-Depends: firmware (>= 15.0)
-Filename: debs/Raigram_13.5_iphoneos-arm.deb
-Size: 69435236
-MD5sum: a8a00b6d5dafcca3b2edb4797b500875
-SHA1: aa2190c884110cb9782a8bb1dfb4a053100ce32f
-SHA256: f17000e5aefa2e22908859b5318f2050a3116f887a09ff61af5123a92674c0d9
-Section: Applications
-Homepage: https://x6x3.github.io
-Description: About Raigram
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/raigram.html
-Icon: https://x6x3.github.io/repo/icons/raigram.png
-Name: Raigram
-SileoDepiction: https://x6x3.github.io/repo/raigram.json
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
 
 Package: com.x6x3.raigramlite
 Version: 1.0
@@ -187,47 +73,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigramlite.html
 Icon: https://x6x3.github.io/repo/icons/raigramlite.png
 Name: Raigram Lite
-SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
-
-Package: com.x6x3.raigramlite
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: Ali Al-Sharif
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: com.x6x3.teleunlimt
-Filename: debs/RaigramLite_1.0_iphoneos-arm.deb
-Size: 120688
-MD5sum: 0e2843e9ae01b4e09924be5ab89442af
-SHA1: 4f2843c58e982683b2f4ae4125776fd91dcca0f9
-SHA256: 8c255d4dc5ccf3f765886639f5690c6d823de4e90eae0003e9d04f2254e9603b
-Section: Tweaks
-Homepage: https://x6x3.github.io
-Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/raigramlite.html
-Icon: https://x6x3.github.io/repo/icons/raigramlite.png
-Name: Raigram Lite
-SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
-
-Package: com.x6x3.raigramlite
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: Ali Al-Sharif
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: com.x6x3.teleunlimt
-Filename: debs/RaigramLite_1.0_iphoneos-arm64e.deb
-Size: 120690
-MD5sum: d3ac4cb3ebae88dea9f8615f6f2a376c
-SHA1: bc48870e317eb08d36021f5705ee37a1496fbdb3
-SHA256: f804e9a30b71052528fcdccf095515f76b4746a2ba467e2934e0cdf483ce2b79
-Section: Tweaks
-Homepage: https://x6x3.github.io
-Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
-Author: Ali Al-Sharif
-Depiction: https://x6x3.github.io/repo/raigramlite.html
-Icon: https://x6x3.github.io/repo/icons/raigramlite.png
-Name: Raigram Lite
-SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
 
 Package: com.x6x3.teleunlimt
 Version: 1.0
@@ -246,24 +92,5 @@ Author: x6x3
 Depiction: https://x6x3.github.io/repo/teleunlimt.html
 Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
 Name: Unlimited accs for Telegram
-SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
-
-Package: com.x6x3.teleunlimt
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: x6x3
-Depends: mobilesubstrate
-Filename: debs/com.x6x3.teleunlimt_1.0_iphoneos-arm.deb
-Size: 12412
-MD5sum: 0a0a3fa9fc84ea2b5e79870b3377d29d
-SHA1: fd5af8148d2d747b9cc88b72c28d977228b32668
-SHA256: 17b5bde4e590eff8773a68f318beaf2e3c71173d0df0197aa8e3e46906bd23b1
-Section: Tweaks
-Homepage: https://github.com/x6x3/TeleUnlimt
-Description: Add unlimited accounts in Telegram
-Author: x6x3
-Depiction: https://x6x3.github.io/repo/teleunlimt.html
-Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
-Name: Unlimited accs for Telegram
-SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
+Sileodepiction: https://x6x3.github.io/repo/teleunlimt.json
 

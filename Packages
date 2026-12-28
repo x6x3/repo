@@ -55,6 +55,51 @@ Icon: https://x6x3.github.io/repo/icons/hexiar.png
 Name: Hexiar
 SileoDepiction: https://x6x3.github.io/repo/hexiar.json
 
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.1
+Architecture: iphoneos-arm
+Maintainer: x6x3
+Depends: firmware (>= 14.0)
+Filename: debs/Novella_1.0.0b-fork.1_rootful.deb
+Size: 29492
+MD5sum: 26fe827303b1414d64481ec7a94cbeac
+SHA1: 302d4ec77f1b9a4e272cdce665eaaff38c9462c5
+SHA256: 5a719d5e371248164de3852f9828d24d3e5003da1b055a05fa52bc16c46b4e4a
+Section: Tweaks
+Description: Free IAP tweak forked from Satella. Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, Purchasely. Thread-safe proxies, receipt generation, per-app config, stealth.
+Author: x6x3
+Name: Novella
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.1
+Architecture: iphoneos-arm64e
+Maintainer: x6x3
+Depends: firmware (>= 14.0)
+Filename: debs/Novella_1.0.0b-fork.1_roothide.deb
+Size: 29640
+MD5sum: 05fa155e3be15098c02181bea484a0c9
+SHA1: d441f60c027848a50c7cc9706302211ccf38abd8
+SHA256: 634baf700a0855b4854602c852a25ae0f199767da8c96c681e1398445cb05344
+Section: Tweaks
+Description: Free IAP tweak forked from Satella. Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, Purchasely. Thread-safe proxies, receipt generation, per-app config, stealth.
+Author: x6x3
+Name: Novella
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.1
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: firmware (>= 14.0)
+Filename: debs/Novella_1.0.0b-fork.1_rootless.deb
+Size: 29636
+MD5sum: ba49cfe421d10dfff55389968402e752
+SHA1: f6613c55bccd0302a10f42a6f5581a77d8c66007
+SHA256: 251a7c090b5e42f0fa64665b1064ea4c2913a1058d1e048605cfb79314503238
+Section: Tweaks
+Description: Free IAP tweak forked from Satella. Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, Purchasely. Thread-safe proxies, receipt generation, per-app config, stealth.
+Author: x6x3
+Name: Novella
+
 Package: com.x6x3.raigram
 Version: 13.5-2
 Architecture: iphoneos-arm64e

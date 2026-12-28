@@ -15,7 +15,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/hexiar.html
 Icon: https://x6x3.github.io/repo/icons/hexiar.png
 Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
 
 Package: com.x6x3.hexiar
 Version: 1.7.1
@@ -34,7 +34,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/hexiar.html
 Icon: https://x6x3.github.io/repo/icons/hexiar.png
 Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
 
 Package: com.x6x3.hexiar
 Version: 1.7.1
@@ -53,7 +53,61 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/hexiar.html
 Icon: https://x6x3.github.io/repo/icons/hexiar.png
 Name: Hexiar
-SileoDepiction: https://x6x3.github.io/repo/hexiar.json
+Sileodepiction: https://x6x3.github.io/repo/hexiar.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.6
+Architecture: iphoneos-arm64e
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/Novella_1.0.0b-fork.6_roothide.deb
+Size: 69248
+MD5sum: 27fcd8aac10d4c30bae23afc67aa5ae2
+SHA1: 9ee8849abfd2a4fd89bd05c148a69c2d7cf494ce
+SHA256: efd26c640759a17f9a5443f2e99c9e0c1200c9e42d919c4d8d279200c929c119
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.6
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/Novella_1.0.0b-fork.6_rootless.deb
+Size: 69248
+MD5sum: 9bee8f1bbcc660a4f466a779ce05af49
+SHA1: 24eb6bca26b7be4a7b318242e9e42fae5f726147
+SHA256: 30ed705f417ea38ae87ebdc89e2092bd5658979d089becd042fd62d879974522
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.6
+Architecture: iphoneos-arm
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/Novella_1.0.0b-fork.6_rootful.deb
+Size: 69248
+MD5sum: d6431a92e0221464373914d0b0e4b484
+SHA1: 71ce3be408ef6c219c6b8e3ae328b9119ba2a9ca
+SHA256: 4eb46153f4f620fea73c3807be2539b7d7976fd5b9950d5c05ac11fef5c18faf
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
 
 Package: com.x6x3.raigram
 Version: 13.5-2
@@ -73,7 +127,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigram.html
 Icon: https://x6x3.github.io/repo/icons/raigram.png
 Name: Raigram
-SileoDepiction: https://x6x3.github.io/repo/raigram.json
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
 
 Package: com.x6x3.raigram
 Version: 13.5-2
@@ -93,7 +147,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigram.html
 Icon: https://x6x3.github.io/repo/icons/raigram.png
 Name: Raigram
-SileoDepiction: https://x6x3.github.io/repo/raigram.json
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
 
 Package: com.x6x3.raigram
 Version: 13.5-2
@@ -113,7 +167,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigram.html
 Icon: https://x6x3.github.io/repo/icons/raigram.png
 Name: Raigram
-SileoDepiction: https://x6x3.github.io/repo/raigram.json
+Sileodepiction: https://x6x3.github.io/repo/raigram.json
 
 Package: com.x6x3.raigramlite
 Version: 1.0
@@ -133,7 +187,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigramlite.html
 Icon: https://x6x3.github.io/repo/icons/raigramlite.png
 Name: Raigram Lite
-SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
 
 Package: com.x6x3.raigramlite
 Version: 1.0
@@ -153,7 +207,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigramlite.html
 Icon: https://x6x3.github.io/repo/icons/raigramlite.png
 Name: Raigram Lite
-SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
 
 Package: com.x6x3.raigramlite
 Version: 1.0
@@ -173,7 +227,7 @@ Author: Ali Al-Sharif
 Depiction: https://x6x3.github.io/repo/raigramlite.html
 Icon: https://x6x3.github.io/repo/icons/raigramlite.png
 Name: Raigram Lite
-SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+Sileodepiction: https://x6x3.github.io/repo/raigramlite.json
 
 Package: com.x6x3.teleunlimt
 Version: 1.0
@@ -192,7 +246,7 @@ Author: x6x3
 Depiction: https://x6x3.github.io/repo/teleunlimt.html
 Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
 Name: Unlimited accs for Telegram
-SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
+Sileodepiction: https://x6x3.github.io/repo/teleunlimt.json
 
 Package: com.x6x3.teleunlimt
 Version: 1.0
@@ -211,5 +265,5 @@ Author: x6x3
 Depiction: https://x6x3.github.io/repo/teleunlimt.html
 Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
 Name: Unlimited accs for Telegram
-SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
+Sileodepiction: https://x6x3.github.io/repo/teleunlimt.json
 

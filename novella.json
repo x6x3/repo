@@ -1,0 +1,56 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://x6x3.github.io/repo/icons/novella-banner.png",
+  "class": "DepictionTabView",
+  "tintColor": "#8a8f98",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Free IAP tweak — fork of Satella with expanded SDK support.\n\nHooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, and Purchasely. Thread-safe proxies, receipt generation, per-app whitelist, and stealth."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0b-fork.6"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Needs",
+          "text": "iOS 14 or later"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless, Rootful, RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "x6x3"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source on GitHub",
+          "action": "https://github.com/x6x3/Novella"
+        }
+      ]
+    },
+    {
+      "tabname": "Changes",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.0b-fork.6**\n\nTransparent overlay button, landscape scroll fix, proper Sileo assets, app whitelist."
+        }
+      ]
+    }
+  ]
+}

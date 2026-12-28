@@ -59,15 +59,15 @@ Package: com.x6x3.novella
 Version: 1.0.0b-fork.2
 Architecture: iphoneos-arm64
 Maintainer: x6x3
-Installed-Size: 528
+Installed-Size: 552
 Depends: mobilesubstrate, firmware (>= 12.2), preferenceloader, com.opa334.altlist
 Filename: debs/Novella_1.0.0b-fork.2_rootless.deb
-Size: 96296
-MD5sum: 93631c49555aa69c5f158934c015eb7f
-SHA1: 03f71c32d5d7aa35c1f085361012ef8023578c86
-SHA256: d2f00d66e91d785e7d7fe43cb6af6cb5b3e794c39f577a965517824ca7fa781b
+Size: 112998
+MD5sum: 8f8816ae4c210a891cb78d4b76241f41
+SHA1: 0ac21a9768287a011b956c377b77b2b6b905fbec
+SHA256: 4fec17158a05bfdd876498ac94f32374dae6ef89e684b85e623bb6331b7ce4a4
 Section: Tweaks (Piracy)
-Description: Satella fork with extra IAP hooks, optimized by x6x3
+Description: In-app overlay IAP tweak. By x6x3, forked from Paisseon
 Author: x6x3
 Icon: https://raw.githubusercontent.com/x6x3/Novella/emt/icon.png
 Name: Novella
@@ -76,15 +76,15 @@ Package: com.x6x3.novella
 Version: 1.0.0b-fork.2
 Architecture: iphoneos-arm
 Maintainer: x6x3
-Installed-Size: 544
+Installed-Size: 592
 Depends: mobilesubstrate, firmware (>= 12.2), preferenceloader, com.opa334.altlist
 Filename: debs/Novella_1.0.0b-fork.2_rootful.deb
-Size: 117510
-MD5sum: 21493c0183c9ef69d1c1b4f3903c6cae
-SHA1: abbe1f7aae2c0c9e1074c537c127acb9362ae112
-SHA256: 7e3014f29f2b759dce0cc44af96645bbabdbeec1eee06acb238511cee4f5a566
+Size: 122158
+MD5sum: 3a68c1f8c3ee58f88d3e871684b8e9a5
+SHA1: 3c020ba93cc0d9a8ab306bb6c7b0b1f2e6fe5fb4
+SHA256: 47961c6f358bd0d7e1e50a95caac9dd48c0f584db50f35ba764fd35d87dcc8c2
 Section: Tweaks (Piracy)
-Description: Satella fork with extra IAP hooks, optimized by x6x3
+Description: In-app overlay IAP tweak. By x6x3, forked from Paisseon
 Author: x6x3
 Icon: https://raw.githubusercontent.com/x6x3/Novella/emt/icon.png
 Name: Novella

@@ -92,7 +92,7 @@ ${part}
   const mark = (body) => ({ class: 'DepictionMarkdownView', markdown: body });
   const cell = (name, body) => ({ class: 'DepictionTableTextView', title: name, text: body });
   const line = { class: 'DepictionSeparatorView' };
-  writeFileSync(`${item.slug}.json`, JSON.stringify({ minVersion: '0.1', class: 'DepictionTabView', tintColor: '#8a8f98', tabs: [
+  writeFileSync(`${item.slug}.json`, JSON.stringify({ minVersion: '0.1', ...(item.banner ? { headerImage: item.banner } : {}), class: 'DepictionTabView', tintColor: '#8a8f98', tabs: [
     { tabname: 'Details', class: 'DepictionStackView', views: [
       ...(item.about ? [{ class: 'DepictionTableButtonView', title: `About ${item.name}`, action: item.about }] : [mark([item.line, ...item.text].join('\n\n'))]),
       ...(item.parts.length ? [line, mark(item.parts.map(([name, rows]) => `**${name}**\n\n${rows.map((row) => `- ${row}`).join('\n')}`).join('\n\n'))] : []),

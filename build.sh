@@ -2,7 +2,7 @@
 set -eu
 cd "$(dirname "$0")"
 
-dpkg-scanpackages -m debs | sed "s/^Sileodepiction:/SileoDepiction:/" > Packages
+dpkg-scanpackages -m debs | sed -e "s/^Sileodepiction:/SileoDepiction:/" -e "/^Depiction: .*novella/d" > Packages
 gzip -9nc Packages > Packages.gz
 bzip2 -9c Packages > Packages.bz2
 

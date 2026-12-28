@@ -3,7 +3,7 @@
     "id": "com.x6x3.novella",
     "slug": "novella",
     "kind": "tweak",
-    "line": "Free IAP tweak \u2014 fork of Satella with expanded SDK support.",
+    "line": "Free IAP tweak — fork of Satella with expanded SDK support.",
     "text": [
       "Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, and Purchasely. Thread-safe proxies, receipt generation, per-app whitelist, and stealth."
     ],
@@ -20,7 +20,8 @@
       ]
     ],
     "source": "https://github.com/x6x3/Novella",
-    "banner": "https://x6x3.github.io/repo/icons/novella-banner.png"
+    "banner": "https://x6x3.github.io/repo/icons/novella-banner.png",
+    "hide": true
   },
   {
     "id": "com.x6x3.hexiar",
@@ -28,33 +29,31 @@
     "kind": "tweak",
     "line": "See inside an iPhone app while it runs.",
     "text": [
-      "Hold three fingers in any app and a small button appears. Tap it to open the panel. Hold again to put it all away."
+      "Hold three fingers in any app, then tap the button. Hold again to hide it."
     ],
     "parts": [
       [
         "Dump",
         [
-          "Every class, method and offset, as text or JSON.",
-          "Objective-C, Swift, C++, Unity, React Native, Flutter, Xamarin and Cordova apps."
+          "Classes, methods and offsets, as text or JSON."
         ]
       ],
       [
-        "IL2CPP Deep",
+        "Unity",
         [
-          "Unity classes, fields and the objects alive right now."
+          "Classes, fields and live objects."
         ]
       ],
       [
-        "Dynamic Dump",
+        "Record",
         [
-          "Press play, use the app, press pause.",
           "Calls, touches, screens and requests, in one zip."
         ]
       ],
       [
         "Network",
         [
-          "Requests and their answers. Copy one as cURL."
+          "See requests and answers. Copy as cURL."
         ]
       ],
       [
@@ -66,26 +65,19 @@
       [
         "Capture",
         [
-          "The current screen as JSON."
+          "Save the current screen as JSON."
         ]
       ],
       [
-        "Search",
+        "Memory",
         [
-          "Find a value in memory, then edit or lock it.",
-          "Memory Watcher finds a value when it changes."
+          "Find a value, then edit or lock it."
         ]
       ],
       [
-        "Browse",
+        "Files",
         [
-          "Open, edit and share the app's own files."
-        ]
-      ],
-      [
-        "Saved",
-        [
-          "Your dumps and recordings, also the ones saved before a crash."
+          "Open, edit and share the app's files."
         ]
       ]
     ],
@@ -93,75 +85,75 @@
     "log": [
       [
         "1.7.1",
-        "Fixes crashes when capturing a screen or saving data."
+        "Fixed crashes in Capture and when saving."
       ],
       [
         "1.7",
-        "Redesigned panel, Memory Watcher, and progress for exports."
+        "New panel and Memory Watcher."
       ],
       [
         "1.6.1",
-        "Fixes crashes from updates sent off the main thread."
+        "Fixed a crash."
       ],
       [
         "1.6",
-        "Crash guards around IL2CPP analysis."
+        "Fewer Unity crashes."
       ],
       [
         "1.5.1",
-        "Fewer crashes at launch and longer recordings."
+        "Fewer crashes at launch. Longer recordings."
       ],
       [
         "1.5",
-        "Dynamic Dump: full live analysis into one zip, with new settings."
+        "Dynamic Dump: record everything into one zip."
       ],
       [
         "1.4",
-        "New IL2CPP tools: method tracing, field watches and hook generator."
+        "Unity method tracing, field watches and hook generator."
       ],
       [
         "1.3.3",
-        "IL2CPP Live is lighter, with Light and Full modes."
+        "Lighter Unity recording."
       ],
       [
         "1.3.2",
-        "IL2CPP Live: record field changes and label them."
+        "Record Unity field changes."
       ],
       [
         "1.3.1",
-        "Deeper IL2CPP inspection: full class dump, singletons and live objects."
+        "Full Unity class dump."
       ],
       [
         "1.3",
-        "Capture the screen in one tap, and resize the panel."
+        "Capture button. Resizable panel."
       ],
       [
         "1.2.0",
-        "Network tab shows GraphQL names and uses less memory."
+        "GraphQL names in Network."
       ],
       [
         "1.1.0",
-        "Search and edit values in memory, and fewer crashes."
+        "Search and edit memory."
       ],
       [
         "1.0.5",
-        "Auto-trace: record, play, stop, and get one zip."
+        "Record, stop, get a zip."
       ],
       [
         "1.0.4",
-        "New Trace screen: hooks, memory watch and value finders."
+        "Trace screen."
       ],
       [
         "1.0.3",
-        "Lighter recording, with auto-save."
+        "Lighter recording. Auto-save."
       ],
       [
         "1.0.2",
-        "Better network capture, with HAR export."
+        "Better network capture. HAR export."
       ],
       [
         "1.0.1",
-        "Dumps more kinds of apps."
+        "Works with more kinds of apps."
       ],
       [
         "1.0",
@@ -174,9 +166,9 @@
     "id": "com.x6x3.raigram",
     "slug": "raigram",
     "kind": "app",
-    "line": "A Very Strong Modified Telegram App With All Your needs",
+    "line": "A modified Telegram app.",
     "text": [
-      "This is Closed-Source For Now, soon it will be Open-source."
+      "Closed source for now."
     ],
     "parts": [],
     "needs": "iOS 15 or later",
@@ -196,24 +188,21 @@
     "id": "com.x6x3.raigramlite",
     "slug": "raigramlite",
     "kind": "tweak",
-    "line": "Ghost mode, deleted messages, call recording and unlimited accounts for Telegram.",
+    "line": "Ghost mode, deleted messages and call recording for Telegram.",
     "text": [
-      "Open it from Telegram's settings, or hold two fingers anywhere in Telegram.",
-      "Everything stays on your iPhone."
+      "Open it from Telegram's settings, or hold two fingers. Everything stays on your iPhone."
     ],
     "parts": [
       [
-        "Ghost Mode",
+        "Ghost mode",
         [
-          "Hide online, typing and read receipts.",
-          "Hide story views, and listened or viewed marks."
+          "Hide online, typing, read receipts and story views."
         ]
       ],
       [
         "Messages",
         [
-          "Keep deleted messages, with a searchable list.",
-          "Keep disappearing messages."
+          "Keep deleted and disappearing messages."
         ]
       ],
       [
@@ -231,7 +220,7 @@
       [
         "Accounts",
         [
-          "Add unlimited accounts."
+          "Add as many as you want."
         ]
       ]
     ],
@@ -243,25 +232,5 @@
       ]
     ],
     "source": "https://github.com/x6x3/RaigramLite"
-  },
-  {
-    "id": "com.x6x3.teleunlimt",
-    "slug": "teleunlimt",
-    "kind": "tweak",
-    "line": "Add unlimited accounts in Telegram.",
-    "text": [
-      "When Telegram shows its limit screen as you add an account, the tweak closes that screen and starts adding the account.",
-      "Restart Telegram after installing."
-    ],
-    "parts": [],
-    "needs": "iOS 9 or later",
-    "note": "Raigram Lite already includes this. Not made by or connected to Telegram.",
-    "log": [
-      [
-        "1.0",
-        "First release."
-      ]
-    ],
-    "source": "https://github.com/x6x3/TeleUnlimt"
   }
 ]

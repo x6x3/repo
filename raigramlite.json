@@ -9,14 +9,14 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Ghost mode, deleted messages, call recording and unlimited accounts for Telegram.\n\nOpen it from Telegram's settings, or hold two fingers anywhere in Telegram.\n\nEverything stays on your iPhone."
+          "markdown": "Ghost mode, deleted messages and call recording for Telegram.\n\nOpen it from Telegram's settings, or hold two fingers. Everything stays on your iPhone."
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Ghost Mode**\n\n- Hide online, typing and read receipts.\n- Hide story views, and listened or viewed marks.\n\n**Messages**\n\n- Keep deleted messages, with a searchable list.\n- Keep disappearing messages.\n\n**Calls**\n\n- Record calls, then play or share them.\n\n**Screenshots**\n\n- Hide the tweak, or all of Telegram.\n\n**Accounts**\n\n- Add unlimited accounts."
+          "markdown": "**Ghost mode**\n\n- Hide online, typing, read receipts and story views.\n\n**Messages**\n\n- Keep deleted and disappearing messages.\n\n**Calls**\n\n- Record calls, then play or share them.\n\n**Screenshots**\n\n- Hide the tweak, or all of Telegram.\n\n**Accounts**\n\n- Add as many as you want."
         },
         {
           "class": "DepictionSeparatorView"

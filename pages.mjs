@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const site = 'https://x6x3.github.io/repo/';
 const pack = readFileSync('Packages', 'utf8').trim().split('\n\n').map((part) => Object.fromEntries(part.split('\n').filter((row) => /^\S+: /.test(row)).map((row) => [row.slice(0, row.indexOf(':')), row.slice(row.indexOf(':') + 2)])));
 const jail = { 'iphoneos-arm64': 'Rootless', 'iphoneos-arm': 'Rootful', 'iphoneos-arm64e': 'RootHide' };
-const list = JSON.parse(readFileSync('list.json', 'utf8')).map((item) => {
+const list = JSON.parse(readFileSync('list.json', 'utf8')).filter((item) => !item.hide).map((item) => {
   const vers = item.log[0][0];
   const debs = Object.keys(jail).flatMap((arch) => pack.filter((one) => one.Package === item.id && one.Architecture === arch && one.Version === vers));
   if (!debs.length) throw new Error(`No package for ${item.id} ${vers}`);
@@ -66,7 +66,7 @@ const wall = [...byte].map((code, pos) => (text[pos] ? `<span style="--n:${pos}"
 
 page('index.html', 'x6x3 repo', 'Tweaks and apps by x6x3 for jailbroken iPhones, for Sileo and Zebra.', 'home', `<section class="hero"><div>
 ${title('x6x3 repo')}
-<p>What I make for jailbroken iPhones.</p>
+<p>My tweaks and apps for jailbroken iPhones.</p>
 ${add}
 </div>
 <div class="box">${man}<div class="hex" aria-hidden="true">${wall}</div><p>The first ${byte.length} bytes of ${esc(lead.name)}.</p></div></section>
@@ -76,8 +76,8 @@ ${add}
 </div>`);
 
 const rows = (part) => `<ul class="list">${part.map((item, pos) => `<li style="--n:${pos}"><a href="/repo/${item.slug}.html">${icon(item, 80).replace('<img', `<img style="view-transition-name:${item.slug}"`)}<div><h3>${esc(item.name)}</h3><p>${esc(item.line)}</p></div><small>${item.vers}</small></a></li>`).join('')}</ul>`;
-page('tweaks/index.html', 'Tweaks · x6x3 repo', 'Tweaks by x6x3 for jailbroken iPhones.', 'tweak', `<div class="open">${title('Tweaks')}<p>They change apps that are already on your iPhone.</p>${add}</div>\n${rows(tool)}`);
-page('apps/index.html', 'Apps · x6x3 repo', 'Apps by x6x3 for jailbroken iPhones.', 'app', `<div class="open">${title('Apps')}<p>${apps.length ? 'They get their own icon on your Home Screen.' : 'There are no apps here yet.'}</p>${add}</div>\n${apps.length ? rows(apps) : ''}`);
+page('tweaks/index.html', 'Tweaks · x6x3 repo', 'Tweaks by x6x3 for jailbroken iPhones.', 'tweak', `<div class="open">${title('Tweaks')}<p>For apps you already have.</p>${add}</div>\n${rows(tool)}`);
+page('apps/index.html', 'Apps · x6x3 repo', 'Apps by x6x3 for jailbroken iPhones.', 'app', `<div class="open">${title('Apps')}<p>${apps.length ? 'They install as their own app.' : 'Nothing here yet.'}</p>${add}</div>\n${apps.length ? rows(apps) : ''}`);
 
 for (const item of list) {
   const part = item.parts.length ? `<section class="sect"><h2>Features</h2><ul class="part">${item.parts.map(([name, rows]) => `<li><strong>${esc(name)}</strong>:<ul>${rows.map((row) => `<li>${esc(row)}</li>`).join('')}</ul></li>`).join('')}</ul></section>` : '';

@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Tweaks and apps by x6x3
-Date: Mon, 28 Dec 2026 16:53:48 UTC
+Date: Mon, 28 Dec 2026 18:41:37 UTC
 MD5Sum:
- 9ca1eacdd644edcfc66bc45a54cbdd99 9483 Packages
- 7f9218844c09132fa54eb13914eef628 2158 Packages.gz
- 27ad41c91dfb8e5fb1e2771a8d7eecb3 2333 Packages.bz2
+ 03185e61cfdd475b766023456da762e6 7990 Packages
+ 89e984d688a4bea73ee6bbf30941824e 1890 Packages.gz
+ a17c8fa2a1d7f1e5b916a57d278ee178 2097 Packages.bz2
 SHA1:
- 9c113a077c6cd9339dff6384cbdd8645d8d1e507 9483 Packages
- 67626953cb01ef6bbfa1b41cc4b46eabf127c692 2158 Packages.gz
- 2b9fd430637e1ac4a45eb52d17a382b98eec04f7 2333 Packages.bz2
+ 0da72b0181cd38c67b59668c252ce5abca219dcd 7990 Packages
+ 2466fe65b4dac6506218ad73a9f0613333357407 1890 Packages.gz
+ c315c910ababc3662cb59538b9918e7d06773294 2097 Packages.bz2
 SHA256:
- a35f9ee4ab0c1325d7cbce2278807fe984b66053a9b3d522522a9ad728ba8aa5 9483 Packages
- cf922651a2f02d14fa7aaa61ede251dec6fab56e6944f4f9015f8ebbadbce900 2158 Packages.gz
- 2fae7f05b8cf8b09b79fa0070faaf79583749bd67add76f22160fc7562d065f9 2333 Packages.bz2
+ 8b9e36e8704b099dc4000d0c1434f2d1c677a0d165a52484aa2fe78cbdb978e5 7990 Packages
+ c8fdf48bd2dc4ea73853c42f06349046335643d8576e45362e438660cf982a7f 1890 Packages.gz
+ 68b1f07389ae9d903150b1a502a5d4c1ce1bc68dcaa0acbc1becfea6de733055 2097 Packages.bz2

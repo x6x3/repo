@@ -231,3 +231,38 @@ Icon: https://x6x3.github.io/repo/icons/teleunlimt.png
 Name: Unlimited accs for Telegram
 SileoDepiction: https://x6x3.github.io/repo/teleunlimt.json
 
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.7
+Architecture: iphoneos-arm64
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/Novella_1.0.0b-fork.7_rootless.deb
+Size: 72960
+MD5sum: 441fa1478c5a8889eb80b8bd2eedf5ad
+SHA1: 19f4ad14170d2d791c1c1bc32fd936a2759f915a
+SHA256: 618e974b10536f4342aab1c31573961c18394e9840cc4969413ceb57a8acfcc5
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json
+
+Package: com.x6x3.novella
+Version: 1.0.0b-fork.7
+Architecture: iphoneos-arm64e
+Maintainer: x6x3
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/Novella_1.0.0b-fork.7_roothide.deb
+Size: 72964
+MD5sum: 4975dc01ec7b829afb39b58538297469
+SHA1: a7fb6871a5de7e08ed5ec69125ea057c386ed91c
+SHA256: b0f00f4cc5be2c4237e3941105afe5dc6a533ff04c21d462e346ea747916b75d
+Section: Tweaks
+Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
+Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
+Name: Novella
+Sileodepiction: https://x6x3.github.io/repo/novella.json

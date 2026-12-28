@@ -1,0 +1,55 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#8a8f98",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A fork of Satella with expanded SDK support and improved stability.\n\nHooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, and Purchasely. Thread-safe proxies, receipt generation, per-app configuration, and stealth."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0b-fork.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Needs",
+          "text": "iOS 14 or later"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless, Rootful, RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "x6x3"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source on GitHub",
+          "action": "https://github.com/x6x3/Novella"
+        }
+      ]
+    },
+    {
+      "tabname": "Changes",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.0b-fork.1**\n\nInitial fork based on Satella 2 with added SDK support and stability improvements."
+        }
+      ]
+    }
+  ]
+}

@@ -61,14 +61,17 @@ Architecture: iphoneos-arm
 Maintainer: x6x3
 Depends: firmware (>= 14.0)
 Filename: debs/Novella_1.0.0b-fork.1_rootful.deb
-Size: 29492
-MD5sum: 26fe827303b1414d64481ec7a94cbeac
-SHA1: 302d4ec77f1b9a4e272cdce665eaaff38c9462c5
-SHA256: 5a719d5e371248164de3852f9828d24d3e5003da1b055a05fa52bc16c46b4e4a
+Size: 29596
+MD5sum: 3b0bb3018d16a68ccc677be3ccc0256a
+SHA1: 5ebb15df4f4254ea5d14baf739693894ec42dc6f
+SHA256: 8cb5c0b8dc61fb0362ec2648d585c4e657fd51e332e2609f1fdbcb1b6af0a16d
 Section: Tweaks
 Description: Free IAP tweak forked from Satella. Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, Purchasely. Thread-safe proxies, receipt generation, per-app config, stealth.
 Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
 Name: Novella
+SileoDepiction: https://x6x3.github.io/repo/novella.json
 
 Package: com.x6x3.novella
 Version: 1.0.0b-fork.1
@@ -76,14 +79,17 @@ Architecture: iphoneos-arm64e
 Maintainer: x6x3
 Depends: firmware (>= 14.0)
 Filename: debs/Novella_1.0.0b-fork.1_roothide.deb
-Size: 29640
-MD5sum: 05fa155e3be15098c02181bea484a0c9
-SHA1: d441f60c027848a50c7cc9706302211ccf38abd8
-SHA256: 634baf700a0855b4854602c852a25ae0f199767da8c96c681e1398445cb05344
+Size: 29680
+MD5sum: 956f8c497975965e605832fd6255bbd6
+SHA1: 87d30755dbcf2cdf241591b82ed1db5187b77dbf
+SHA256: fb7177046e285217fbc08ff5551f7f53a9f3b93848436c0e39025e2f1b949d5f
 Section: Tweaks
 Description: Free IAP tweak forked from Satella. Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, Purchasely. Thread-safe proxies, receipt generation, per-app config, stealth.
 Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
 Name: Novella
+SileoDepiction: https://x6x3.github.io/repo/novella.json
 
 Package: com.x6x3.novella
 Version: 1.0.0b-fork.1
@@ -91,14 +97,17 @@ Architecture: iphoneos-arm64
 Maintainer: x6x3
 Depends: firmware (>= 14.0)
 Filename: debs/Novella_1.0.0b-fork.1_rootless.deb
-Size: 29636
-MD5sum: ba49cfe421d10dfff55389968402e752
-SHA1: f6613c55bccd0302a10f42a6f5581a77d8c66007
-SHA256: 251a7c090b5e42f0fa64665b1064ea4c2913a1058d1e048605cfb79314503238
+Size: 29680
+MD5sum: eebb16aa1202124ff6a18e148f45ead3
+SHA1: 34c45db0872b3127b4f2158f0f50701d6549f82d
+SHA256: f1de7248f64f5afae3f672d56a7663685540a3937f955108d87d9c64bba06d6c
 Section: Tweaks
 Description: Free IAP tweak forked from Satella. Hooks StoreKit, NSURLProtocol, OpenIAP, Unity, RevenueCat, Qonversion, Adapty, Superwall, Glassfy, Purchasely. Thread-safe proxies, receipt generation, per-app config, stealth.
 Author: x6x3
+Depiction: https://x6x3.github.io/repo/novella.html
+Icon: https://x6x3.github.io/repo/icons/novella.png
 Name: Novella
+SileoDepiction: https://x6x3.github.io/repo/novella.json
 
 Package: com.x6x3.raigram
 Version: 13.5-2

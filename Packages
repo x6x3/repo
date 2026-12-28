@@ -61,10 +61,10 @@ Architecture: iphoneos-arm64
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/Novella_1.0.0b-fork.4_rootless.deb
-Size: 90320
-MD5sum: ed9d1d0c142480e17c9d1cd3acea3f1a
-SHA1: bc2a98b3916ce0cb57d5f19ca860d02f4f6f9cc9
-SHA256: 603e095f5698d500ccd1017f98e9d854207663a41889c2793a39c8782892772c
+Size: 62232
+MD5sum: 177b0b6018d6412a8c07c8a1a9940079
+SHA1: ec41a132798c523117ee584e3db63dc2803bfeec
+SHA256: 83c3bb951265222f4e0b4469013fd91a819c62578a4c3edf1e8ef1729607fc35
 Section: Tweaks
 Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
 Author: x6x3
@@ -77,10 +77,10 @@ Architecture: iphoneos-arm
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/Novella_1.0.0b-fork.4_rootful.deb
-Size: 90132
-MD5sum: 74e2c1f5292b8b6101782060f647c920
-SHA1: 900acca0850fb4e9c2157f632abf6e07c274e850
-SHA256: e655afdac27c0464e27a8ab5d35559ca060c4bb3d2ae00c9dd837e47b07c6e9a
+Size: 62112
+MD5sum: 83df69f11a292e3b99fb1a63377203d4
+SHA1: ed992a1a3640f6c28349fbd3babed120d6c26e10
+SHA256: 09434908a4d82c7771486a0dd4e5cfa28d8a4a89e304ecdafb7af5f1c787706b
 Section: Tweaks
 Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
 Author: x6x3
@@ -93,10 +93,10 @@ Architecture: iphoneos-arm64e
 Maintainer: x6x3
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/Novella_1.0.0b-fork.4_roothide.deb
-Size: 90316
-MD5sum: f318f3a7bfc33f692b9494a44540dce8
-SHA1: a34d1ad6285a351d9a2fbb05ba35cd2556023763
-SHA256: bfd328953aead5d27d769796550d396fe790024d64323f6f553fd16b4ba8a491
+Size: 62232
+MD5sum: 875f98bc6ce67cb3b0f71327eade2d2c
+SHA1: a6ef5198f5837af2e172df62d8abb4aa7a9dacf5
+SHA256: eff9cdb1148ab514d8c1e5010eb81487c39163c3ba6515111f549579a905bb60
 Section: Tweaks
 Description: By x6x3, forked from Paisseon. Free IAP tweak with expanded SDK support.
 Author: x6x3

@@ -9,14 +9,14 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "See inside an iPhone app while it runs.\n\nHold three fingers in any app to open it. Do it again to put it away."
+          "markdown": "See inside an iPhone app while it runs.\n\nHold three fingers in any app and a small button appears. Tap it to open the panel. Hold again to put it all away."
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Dump**\n\n- Classes, methods, offsets and views.\n- Unity, React Native, Flutter, Xamarin, Cordova, C++ and Swift apps too.\n\n**Record**\n\n- Calls, touches and screens, live.\n\n**Network**\n\n- Requests and their answers.\n\n**Views**\n\n- Tap one, then change it.\n\n**Files**\n\n- Browse and edit what the app keeps."
+          "markdown": "**Dump**\n\n- Every class, method and offset, as text or JSON.\n- Objective-C, Swift, C++, Unity, React Native, Flutter, Xamarin and Cordova apps.\n\n**IL2CPP Deep**\n\n- Unity classes, fields and the objects alive right now.\n\n**Dynamic Dump**\n\n- Press play, use the app, press pause.\n- Calls, touches, screens and requests, in one zip.\n\n**Network**\n\n- Requests and their answers. Copy one as cURL.\n\n**FLEX**\n\n- Tap anything on screen to dump it.\n\n**Capture**\n\n- The current screen as JSON.\n\n**Search**\n\n- Find a value in memory, then edit or lock it.\n- Memory Watcher finds a value when it changes.\n\n**Browse**\n\n- Open, edit and share the app's own files.\n\n**Saved**\n\n- Your dumps and recordings, also the ones saved before a crash."
         },
         {
           "class": "DepictionSeparatorView"
@@ -24,7 +24,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.6.1"
+          "text": "1.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -54,7 +54,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.6.1**\n\nFixes crashes from updates sent off the main thread.\n\n**1.6**\n\nCrash guards around IL2CPP analysis.\n\n**1.5.1**\n\nFewer crashes at launch and longer recordings.\n\n**1.5**\n\nDynamic Dump: full live analysis into one zip, with new settings.\n\n**1.4**\n\nNew IL2CPP tools: method tracing, field watches and hook generator.\n\n**1.3.3**\n\nIL2CPP Live is lighter, with Light and Full modes.\n\n**1.3.2**\n\nIL2CPP Live: record field changes and label them.\n\n**1.3.1**\n\nDeeper IL2CPP inspection: full class dump, singletons and live objects.\n\n**1.3**\n\nCapture the screen in one tap, and resize the panel.\n\n**1.2.0**\n\nNetwork tab shows GraphQL names and uses less memory.\n\n**1.1.0**\n\nSearch and edit values in memory, and fewer crashes.\n\n**1.0.5**\n\nAuto-trace: record, play, stop, and get one zip.\n\n**1.0.4**\n\nNew Trace screen: hooks, memory watch and value finders.\n\n**1.0.3**\n\nLighter recording, with auto-save.\n\n**1.0.2**\n\nBetter network capture, with HAR export.\n\n**1.0.1**\n\nDumps more kinds of apps.\n\n**1.0**\n\nFirst release."
+          "markdown": "**1.7**\n\nRedesigned panel, Memory Watcher, and progress for exports.\n\n**1.6.1**\n\nFixes crashes from updates sent off the main thread.\n\n**1.6**\n\nCrash guards around IL2CPP analysis.\n\n**1.5.1**\n\nFewer crashes at launch and longer recordings.\n\n**1.5**\n\nDynamic Dump: full live analysis into one zip, with new settings.\n\n**1.4**\n\nNew IL2CPP tools: method tracing, field watches and hook generator.\n\n**1.3.3**\n\nIL2CPP Live is lighter, with Light and Full modes.\n\n**1.3.2**\n\nIL2CPP Live: record field changes and label them.\n\n**1.3.1**\n\nDeeper IL2CPP inspection: full class dump, singletons and live objects.\n\n**1.3**\n\nCapture the screen in one tap, and resize the panel.\n\n**1.2.0**\n\nNetwork tab shows GraphQL names and uses less memory.\n\n**1.1.0**\n\nSearch and edit values in memory, and fewer crashes.\n\n**1.0.5**\n\nAuto-trace: record, play, stop, and get one zip.\n\n**1.0.4**\n\nNew Trace screen: hooks, memory watch and value finders.\n\n**1.0.3**\n\nLighter recording, with auto-save.\n\n**1.0.2**\n\nBetter network capture, with HAR export.\n\n**1.0.1**\n\nDumps more kinds of apps.\n\n**1.0**\n\nFirst release."
         }
       ]
     }

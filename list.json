@@ -5,43 +5,73 @@
     "kind": "tweak",
     "line": "See inside an iPhone app while it runs.",
     "text": [
-      "Hold three fingers in any app to open it. Do it again to put it away."
+      "Hold three fingers in any app and a small button appears. Tap it to open the panel. Hold again to put it all away."
     ],
     "parts": [
       [
         "Dump",
         [
-          "Classes, methods, offsets and views.",
-          "Unity, React Native, Flutter, Xamarin, Cordova, C++ and Swift apps too."
+          "Every class, method and offset, as text or JSON.",
+          "Objective-C, Swift, C++, Unity, React Native, Flutter, Xamarin and Cordova apps."
         ]
       ],
       [
-        "Record",
+        "IL2CPP Deep",
         [
-          "Calls, touches and screens, live."
+          "Unity classes, fields and the objects alive right now."
+        ]
+      ],
+      [
+        "Dynamic Dump",
+        [
+          "Press play, use the app, press pause.",
+          "Calls, touches, screens and requests, in one zip."
         ]
       ],
       [
         "Network",
         [
-          "Requests and their answers."
+          "Requests and their answers. Copy one as cURL."
         ]
       ],
       [
-        "Views",
+        "FLEX",
         [
-          "Tap one, then change it."
+          "Tap anything on screen to dump it."
         ]
       ],
       [
-        "Files",
+        "Capture",
         [
-          "Browse and edit what the app keeps."
+          "The current screen as JSON."
+        ]
+      ],
+      [
+        "Search",
+        [
+          "Find a value in memory, then edit or lock it.",
+          "Memory Watcher finds a value when it changes."
+        ]
+      ],
+      [
+        "Browse",
+        [
+          "Open, edit and share the app's own files."
+        ]
+      ],
+      [
+        "Saved",
+        [
+          "Your dumps and recordings, also the ones saved before a crash."
         ]
       ]
     ],
     "needs": "iOS 15 or later",
     "log": [
+      [
+        "1.7",
+        "Redesigned panel, Memory Watcher, and progress for exports."
+      ],
       [
         "1.6.1",
         "Fixes crashes from updates sent off the main thread."
